@@ -140,7 +140,7 @@ export function Hero() {
 
           <motion.div
             {...float(0)}
-            className="absolute -left-4 top-1/2 hidden -translate-y-1/2 lg:-left-10 rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block"
+            className="absolute -left-4 bottom-24 hidden lg:-left-14 rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block"
           >
             <p className="text-[0.65rem] font-semibold uppercase tracking-wider text-muted-foreground">
               Ambientes críticos
