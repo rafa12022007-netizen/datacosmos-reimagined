@@ -43,7 +43,7 @@ export function CloudServices() {
                 src={p.logo}
                 alt={`Logo ${p.name}`}
                 loading="lazy"
-                className="h-12 w-auto max-w-full object-contain sm:h-14"
+                className="max-h-9 w-auto max-w-[80%] object-contain sm:max-h-11"
               />
               <p className="text-center text-sm font-semibold text-foreground">{p.name}</p>
             </motion.div>

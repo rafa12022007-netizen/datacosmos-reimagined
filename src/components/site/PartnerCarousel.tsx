@@ -23,7 +23,7 @@ export function PartnerCarousel() {
                   src={p.logo}
                   alt={`Logo ${p.name}`}
                   loading="lazy"
-                  className="h-12 w-auto max-w-full object-contain sm:h-14"
+                  className="max-h-8 w-auto max-w-[78%] object-contain"
                 />
               </div>
             </li>
