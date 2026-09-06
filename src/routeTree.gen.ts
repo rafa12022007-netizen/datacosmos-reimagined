@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CloudServicesRouteImport } from './routes/cloud-services'
 import { Route as DatabaseServicesRouteImport } from './routes/database-services'
+import { Route as LicenciamentoRouteImport } from './routes/licenciamento'
 import { Route as ProjetosDeTiRouteImport } from './routes/projetos-de-ti'
 
 const IndexRoute = IndexRouteImport.update({
@@ -29,6 +30,11 @@ const DatabaseServicesRoute = DatabaseServicesRouteImport.update({
   path: '/database-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LicenciamentoRoute = LicenciamentoRouteImport.update({
+  id: '/licenciamento',
+  path: '/licenciamento',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProjetosDeTiRoute = ProjetosDeTiRouteImport.update({
   id: '/projetos-de-ti',
   path: '/projetos-de-ti',
@@ -39,12 +45,14 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
+  '/licenciamento': typeof LicenciamentoRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
+  '/licenciamento': typeof LicenciamentoRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
 }
 export interface FileRoutesById {
@@ -52,18 +60,30 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
+  '/licenciamento': typeof LicenciamentoRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/cloud-services' | '/database-services' | '/projetos-de-ti'
+  fullPaths:
+    | '/'
+    | '/cloud-services'
+    | '/database-services'
+    | '/licenciamento'
+    | '/projetos-de-ti'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/cloud-services' | '/database-services' | '/projetos-de-ti'
+  to:
+    | '/'
+    | '/cloud-services'
+    | '/database-services'
+    | '/licenciamento'
+    | '/projetos-de-ti'
   id:
     | '__root__'
     | '/'
     | '/cloud-services'
     | '/database-services'
+    | '/licenciamento'
     | '/projetos-de-ti'
   fileRoutesById: FileRoutesById
 }
@@ -71,6 +91,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CloudServicesRoute: typeof CloudServicesRoute
   DatabaseServicesRoute: typeof DatabaseServicesRoute
+  LicenciamentoRoute: typeof LicenciamentoRoute
   ProjetosDeTiRoute: typeof ProjetosDeTiRoute
 }
 
@@ -97,6 +118,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DatabaseServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/licenciamento': {
+      id: '/licenciamento'
+      path: '/licenciamento'
+      fullPath: '/licenciamento'
+      preLoaderRoute: typeof LicenciamentoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/projetos-de-ti': {
       id: '/projetos-de-ti'
       path: '/projetos-de-ti'
@@ -111,6 +139,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CloudServicesRoute: CloudServicesRoute,
   DatabaseServicesRoute: DatabaseServicesRoute,
+  LicenciamentoRoute: LicenciamentoRoute,
   ProjetosDeTiRoute: ProjetosDeTiRoute,
 }
 export const routeTree = rootRouteImport
