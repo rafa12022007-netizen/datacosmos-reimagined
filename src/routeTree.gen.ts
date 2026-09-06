@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CloudServicesRouteImport } from './routes/cloud-services'
+import { Route as DatabaseServicesRouteImport } from './routes/database-services'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +23,40 @@ const CloudServicesRoute = CloudServicesRouteImport.update({
   path: '/cloud-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DatabaseServicesRoute = DatabaseServicesRouteImport.update({
+  id: '/database-services',
+  path: '/database-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
+  '/database-services': typeof DatabaseServicesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
+  '/database-services': typeof DatabaseServicesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
+  '/database-services': typeof DatabaseServicesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/cloud-services'
+  fullPaths: '/' | '/cloud-services' | '/database-services'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/cloud-services'
-  id: '__root__' | '/' | '/cloud-services'
+  to: '/' | '/cloud-services' | '/database-services'
+  id: '__root__' | '/' | '/cloud-services' | '/database-services'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CloudServicesRoute: typeof CloudServicesRoute
+  DatabaseServicesRoute: typeof DatabaseServicesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +75,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CloudServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/database-services': {
+      id: '/database-services'
+      path: '/database-services'
+      fullPath: '/database-services'
+      preLoaderRoute: typeof DatabaseServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CloudServicesRoute: CloudServicesRoute,
+  DatabaseServicesRoute: DatabaseServicesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
