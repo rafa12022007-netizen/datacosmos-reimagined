@@ -13,10 +13,10 @@ export function CTASection() {
               className="grid-tech pointer-events-none absolute inset-0 opacity-[0.18] mix-blend-overlay"
             />
             <div className="relative mx-auto max-w-3xl text-center">
-              <h2 className="text-section text-primary-foreground">
+              <h2 className="heading-section text-primary-foreground">
                 Sua infraestrutura está preparada para o próximo nível?
               </h2>
-              <p className="text-lead mt-4 text-primary-foreground/85">
+              <p className="body-lead mt-4 text-primary-foreground/85">
                 Converse com nossos especialistas e descubra a melhor solução de Cloud e Banco de Dados para
                 sua empresa.
               </p>

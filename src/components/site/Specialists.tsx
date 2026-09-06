@@ -16,10 +16,10 @@ export function Specialists() {
       <div className="container-page">
         <Reveal className="max-w-3xl">
           <Eyebrow>Quem somos</Eyebrow>
-          <h2 className="text-section mt-4 text-foreground">
+          <h2 className="heading-section mt-4 text-foreground">
             Especialistas em infraestrutura Cloud e Banco de Dados
           </h2>
-          <p className="text-lead mt-4 text-muted-foreground">
+          <p className="body-lead mt-4 text-muted-foreground">
             A Datacosmos une conhecimento técnico profundo e experiência em ambientes corporativos para
             entregar infraestrutura confiável, segura e preparada para crescer.
           </p>

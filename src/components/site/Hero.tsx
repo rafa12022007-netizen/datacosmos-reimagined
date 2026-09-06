@@ -31,7 +31,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.08 }}
-            className="text-hero mt-6 text-foreground"
+            className="heading-hero mt-6 text-foreground"
           >
             Transformamos sua infraestrutura tecnológica com soluções avançadas de{" "}
             <span className="bg-gradient-to-r from-primary to-primary-glow bg-clip-text text-transparent">
@@ -44,7 +44,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.16 }}
-            className="text-lead mt-6 max-w-xl text-muted-foreground"
+            className="body-lead mt-6 max-w-xl text-muted-foreground"
           >
             Conte com uma equipe de experts em Cloud e Banco de Dados para escalar, inovar e garantir a
             eficiência operacional do seu negócio.

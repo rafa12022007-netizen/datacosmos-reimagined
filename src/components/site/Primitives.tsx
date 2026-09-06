@@ -48,8 +48,8 @@ export function SectionTitle({
   return (
     <Reveal className={cn(align === "center" && "mx-auto text-center", "max-w-3xl", className)}>
       {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
-      <h2 className={cn("text-section text-foreground", eyebrow && "mt-4")}>{title}</h2>
-      {description ? <p className="text-lead mt-4 text-muted-foreground">{description}</p> : null}
+      <h2 className={cn("heading-section text-foreground", eyebrow && "mt-4")}>{title}</h2>
+      {description ? <p className="body-lead mt-4 text-muted-foreground">{description}</p> : null}
     </Reveal>
   );
 }

@@ -9,10 +9,10 @@ export function CloudServices() {
       <div className="container-page grid items-center gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-2">
         <Reveal className="min-w-0">
           <Eyebrow>Cloud Services</Eyebrow>
-          <h2 className="text-section mt-4 text-foreground">
+          <h2 className="heading-section mt-4 text-foreground">
             Soluções de infraestrutura Cloud sob medida
           </h2>
-          <p className="text-lead mt-4 text-muted-foreground">
+          <p className="body-lead mt-4 text-muted-foreground">
             Soluções de infraestrutura cloud sob medida para escalar, inovar e garantir a eficiência
             operacional do seu negócio.
           </p>
