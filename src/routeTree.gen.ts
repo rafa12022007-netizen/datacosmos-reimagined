@@ -10,33 +10,167 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as CertificacoesRouteImport } from './routes/certificacoes'
+import { Route as CloudServicesRouteImport } from './routes/cloud-services'
+import { Route as ContatoRouteImport } from './routes/contato'
+import { Route as DatabaseServicesRouteImport } from './routes/database-services'
+import { Route as LicenciamentoRouteImport } from './routes/licenciamento'
+import { Route as ParceirosRouteImport } from './routes/parceiros'
+import { Route as ProjetosDeTiRouteImport } from './routes/projetos-de-ti'
+import { Route as SobreRouteImport } from './routes/sobre'
+import { Route as SolucoesRouteImport } from './routes/solucoes'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CertificacoesRoute = CertificacoesRouteImport.update({
+  id: '/certificacoes',
+  path: '/certificacoes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CloudServicesRoute = CloudServicesRouteImport.update({
+  id: '/cloud-services',
+  path: '/cloud-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContatoRoute = ContatoRouteImport.update({
+  id: '/contato',
+  path: '/contato',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DatabaseServicesRoute = DatabaseServicesRouteImport.update({
+  id: '/database-services',
+  path: '/database-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LicenciamentoRoute = LicenciamentoRouteImport.update({
+  id: '/licenciamento',
+  path: '/licenciamento',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ParceirosRoute = ParceirosRouteImport.update({
+  id: '/parceiros',
+  path: '/parceiros',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjetosDeTiRoute = ProjetosDeTiRouteImport.update({
+  id: '/projetos-de-ti',
+  path: '/projetos-de-ti',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SobreRoute = SobreRouteImport.update({
+  id: '/sobre',
+  path: '/sobre',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SolucoesRoute = SolucoesRouteImport.update({
+  id: '/solucoes',
+  path: '/solucoes',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
+  '/certificacoes': typeof CertificacoesRoute
+  '/cloud-services': typeof CloudServicesRoute
+  '/contato': typeof ContatoRoute
+  '/database-services': typeof DatabaseServicesRoute
+  '/licenciamento': typeof LicenciamentoRoute
+  '/parceiros': typeof ParceirosRoute
+  '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/sobre': typeof SobreRoute
+  '/solucoes': typeof SolucoesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
+  '/certificacoes': typeof CertificacoesRoute
+  '/cloud-services': typeof CloudServicesRoute
+  '/contato': typeof ContatoRoute
+  '/database-services': typeof DatabaseServicesRoute
+  '/licenciamento': typeof LicenciamentoRoute
+  '/parceiros': typeof ParceirosRoute
+  '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/sobre': typeof SobreRoute
+  '/solucoes': typeof SolucoesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
+  '/certificacoes': typeof CertificacoesRoute
+  '/cloud-services': typeof CloudServicesRoute
+  '/contato': typeof ContatoRoute
+  '/database-services': typeof DatabaseServicesRoute
+  '/licenciamento': typeof LicenciamentoRoute
+  '/parceiros': typeof ParceirosRoute
+  '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/sobre': typeof SobreRoute
+  '/solucoes': typeof SolucoesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/blog'
+    | '/certificacoes'
+    | '/cloud-services'
+    | '/contato'
+    | '/database-services'
+    | '/licenciamento'
+    | '/parceiros'
+    | '/projetos-de-ti'
+    | '/sobre'
+    | '/solucoes'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/blog'
+    | '/certificacoes'
+    | '/cloud-services'
+    | '/contato'
+    | '/database-services'
+    | '/licenciamento'
+    | '/parceiros'
+    | '/projetos-de-ti'
+    | '/sobre'
+    | '/solucoes'
+  id:
+    | '__root__'
+    | '/'
+    | '/blog'
+    | '/certificacoes'
+    | '/cloud-services'
+    | '/contato'
+    | '/database-services'
+    | '/licenciamento'
+    | '/parceiros'
+    | '/projetos-de-ti'
+    | '/sobre'
+    | '/solucoes'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BlogRoute: typeof BlogRoute
+  CertificacoesRoute: typeof CertificacoesRoute
+  CloudServicesRoute: typeof CloudServicesRoute
+  ContatoRoute: typeof ContatoRoute
+  DatabaseServicesRoute: typeof DatabaseServicesRoute
+  LicenciamentoRoute: typeof LicenciamentoRoute
+  ParceirosRoute: typeof ParceirosRoute
+  ProjetosDeTiRoute: typeof ProjetosDeTiRoute
+  SobreRoute: typeof SobreRoute
+  SolucoesRoute: typeof SolucoesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +182,91 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/certificacoes': {
+      id: '/certificacoes'
+      path: '/certificacoes'
+      fullPath: '/certificacoes'
+      preLoaderRoute: typeof CertificacoesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cloud-services': {
+      id: '/cloud-services'
+      path: '/cloud-services'
+      fullPath: '/cloud-services'
+      preLoaderRoute: typeof CloudServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contato': {
+      id: '/contato'
+      path: '/contato'
+      fullPath: '/contato'
+      preLoaderRoute: typeof ContatoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/database-services': {
+      id: '/database-services'
+      path: '/database-services'
+      fullPath: '/database-services'
+      preLoaderRoute: typeof DatabaseServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/licenciamento': {
+      id: '/licenciamento'
+      path: '/licenciamento'
+      fullPath: '/licenciamento'
+      preLoaderRoute: typeof LicenciamentoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/parceiros': {
+      id: '/parceiros'
+      path: '/parceiros'
+      fullPath: '/parceiros'
+      preLoaderRoute: typeof ParceirosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projetos-de-ti': {
+      id: '/projetos-de-ti'
+      path: '/projetos-de-ti'
+      fullPath: '/projetos-de-ti'
+      preLoaderRoute: typeof ProjetosDeTiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sobre': {
+      id: '/sobre'
+      path: '/sobre'
+      fullPath: '/sobre'
+      preLoaderRoute: typeof SobreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solucoes': {
+      id: '/solucoes'
+      path: '/solucoes'
+      fullPath: '/solucoes'
+      preLoaderRoute: typeof SolucoesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BlogRoute: BlogRoute,
+  CertificacoesRoute: CertificacoesRoute,
+  CloudServicesRoute: CloudServicesRoute,
+  ContatoRoute: ContatoRoute,
+  DatabaseServicesRoute: DatabaseServicesRoute,
+  LicenciamentoRoute: LicenciamentoRoute,
+  ParceirosRoute: ParceirosRoute,
+  ProjetosDeTiRoute: ProjetosDeTiRoute,
+  SobreRoute: SobreRoute,
+  SolucoesRoute: SolucoesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
