@@ -43,8 +43,6 @@ export function CloudServices() {
                 src={p.logo}
                 alt={`Logo ${p.name}`}
                 loading="lazy"
-                width={151}
-                height={143}
                 className="h-12 w-auto max-w-full object-contain sm:h-14"
               />
               <p className="text-center text-sm font-semibold text-foreground">{p.name}</p>
