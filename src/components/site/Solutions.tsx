@@ -27,7 +27,7 @@ export function Solutions() {
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: i * 0.07, ease: "easeOut" }}
                 whileHover={{ y: -6 }}
-                className="group scroll-mt-28 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
+                className="group flex h-full flex-col scroll-mt-28 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
               >
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
                   <Icon className="h-6 w-6" aria-hidden="true" />
@@ -39,7 +39,7 @@ export function Solutions() {
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
                 <a
                   href="mailto:comercial@datacosmos.com.br"
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary"
+                  className="mt-auto pt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary"
                   aria-label={`Conheça a solução ${s.title}`}
                 >
                   Conheça a solução
