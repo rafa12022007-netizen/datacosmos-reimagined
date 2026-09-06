@@ -31,10 +31,10 @@ export function Footer() {
           <img
             src={logoWhite}
             alt="Datacosmos — Database and Cloud Services"
-            width={355}
-            height={200}
+            width={340}
+            height={49}
             loading="lazy"
-            className="h-9 w-auto"
+            className="h-8 w-auto sm:h-9"
           />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-ink-muted">
             Especialistas em infraestrutura Cloud e Banco de Dados para ambientes corporativos críticos.
