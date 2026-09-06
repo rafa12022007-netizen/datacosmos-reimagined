@@ -49,7 +49,7 @@ export function Header() {
               <li key={l.href}>
                 <a
                   href={l.href}
-                  className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                  className="whitespace-nowrap rounded-md px-2.5 py-2 text-[0.82rem] font-medium text-muted-foreground transition-colors hover:text-primary"
                 >
                   {l.label}
                 </a>
@@ -60,7 +60,7 @@ export function Header() {
 
         <a
           href={CONTACT_HREF}
-          className="ml-auto hidden shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-soft transition-all duration-300 hover:bg-primary-light hover:shadow-glow xl:ml-4 xl:flex"
+          className="ml-auto hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-soft transition-all duration-300 hover:bg-primary-light hover:shadow-glow xl:ml-4 xl:flex"
         >
           Fale com um especialista
           <ArrowRight className="h-4 w-4" aria-hidden="true" />

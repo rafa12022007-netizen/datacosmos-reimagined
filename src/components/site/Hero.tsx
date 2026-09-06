@@ -123,7 +123,7 @@ export function Hero() {
                 </p>
                 <Activity className="h-4 w-4 text-primary" />
               </div>
-              <div className="mt-4 flex items-end gap-1.5">
+              <div className="mt-4 flex h-28 items-end gap-1.5">
                 {[38, 62, 45, 78, 55, 90, 68, 84, 50, 72, 60, 95].map((h, i) => (
                   <motion.span
                     key={i}
@@ -135,7 +135,6 @@ export function Hero() {
                   />
                 ))}
               </div>
-              <div className="mt-3 h-16 w-full" />
             </div>
           </div>
 

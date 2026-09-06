@@ -136,7 +136,7 @@
 }
 
 @utility heading-hero {
-  font-size: clamp(2.1rem, 5.2vw, 4.25rem);
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
   line-height: 1.05;
   letter-spacing: -0.03em;
   font-weight: 800;
