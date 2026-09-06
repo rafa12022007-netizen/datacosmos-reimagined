@@ -44,9 +44,9 @@ export function Header() {
         </a>
 
         <nav aria-label="Navegação principal" className="ml-auto hidden xl:block">
-          <ul className="flex items-center gap-1">
+          <ul className="flex flex-nowrap items-center gap-0.5">
             {navLinks.map((l) => (
-              <li key={l.href}>
+              <li key={l.href} className="shrink-0">
                 <a
                   href={l.href}
                   className="whitespace-nowrap rounded-md px-2.5 py-2 text-[0.82rem] font-medium text-muted-foreground transition-colors hover:text-primary"

@@ -9,7 +9,7 @@ const float = (delay: number) => ({
 
 export function Hero() {
   return (
-    <section id="inicio" className="relative overflow-hidden pb-[clamp(3rem,8vw,6rem)] pt-28 md:pt-36">
+    <section id="inicio" className="relative overflow-hidden pb-[clamp(2rem,5vw,3.5rem)] pt-28 md:pt-32">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
         <div className="grid-tech absolute inset-0 opacity-60 [mask-image:radial-gradient(70%_60%_at_60%_20%,black,transparent)]" />
         <div className="absolute -left-32 top-0 h-[26rem] w-[26rem] rounded-full bg-surface blur-3xl" />
@@ -140,7 +140,7 @@ export function Hero() {
 
           <motion.div
             {...float(0)}
-            className="absolute -left-3 top-24 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block"
+            className="absolute -left-4 top-1/2 hidden -translate-y-1/2 lg:-left-10 rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block"
           >
             <p className="text-[0.65rem] font-semibold uppercase tracking-wider text-muted-foreground">
               Ambientes críticos
@@ -150,7 +150,7 @@ export function Hero() {
 
           <motion.div
             {...float(1.5)}
-            className="absolute -right-3 bottom-10 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block"
+            className="absolute -right-4 -bottom-6 hidden lg:-right-8 rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block"
           >
             <div className="flex items-center gap-2">
               <Database className="h-4 w-4 text-primary" />
