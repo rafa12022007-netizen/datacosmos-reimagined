@@ -13,7 +13,9 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as CloudServicesRouteImport } from './routes/cloud-services'
 import { Route as DatabaseServicesRouteImport } from './routes/database-services'
 import { Route as LicenciamentoRouteImport } from './routes/licenciamento'
+import { Route as ParceirosRouteImport } from './routes/parceiros'
 import { Route as ProjetosDeTiRouteImport } from './routes/projetos-de-ti'
+import { Route as SolucoesRouteImport } from './routes/solucoes'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -35,9 +37,19 @@ const LicenciamentoRoute = LicenciamentoRouteImport.update({
   path: '/licenciamento',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ParceirosRoute = ParceirosRouteImport.update({
+  id: '/parceiros',
+  path: '/parceiros',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProjetosDeTiRoute = ProjetosDeTiRouteImport.update({
   id: '/projetos-de-ti',
   path: '/projetos-de-ti',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SolucoesRoute = SolucoesRouteImport.update({
+  id: '/solucoes',
+  path: '/solucoes',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -46,14 +58,18 @@ export interface FileRoutesByFullPath {
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
+  '/parceiros': typeof ParceirosRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/solucoes': typeof SolucoesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
+  '/parceiros': typeof ParceirosRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/solucoes': typeof SolucoesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -61,7 +77,9 @@ export interface FileRoutesById {
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
+  '/parceiros': typeof ParceirosRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/solucoes': typeof SolucoesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -70,21 +88,27 @@ export interface FileRouteTypes {
     | '/cloud-services'
     | '/database-services'
     | '/licenciamento'
+    | '/parceiros'
     | '/projetos-de-ti'
+    | '/solucoes'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/cloud-services'
     | '/database-services'
     | '/licenciamento'
+    | '/parceiros'
     | '/projetos-de-ti'
+    | '/solucoes'
   id:
     | '__root__'
     | '/'
     | '/cloud-services'
     | '/database-services'
     | '/licenciamento'
+    | '/parceiros'
     | '/projetos-de-ti'
+    | '/solucoes'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -92,7 +116,9 @@ export interface RootRouteChildren {
   CloudServicesRoute: typeof CloudServicesRoute
   DatabaseServicesRoute: typeof DatabaseServicesRoute
   LicenciamentoRoute: typeof LicenciamentoRoute
+  ParceirosRoute: typeof ParceirosRoute
   ProjetosDeTiRoute: typeof ProjetosDeTiRoute
+  SolucoesRoute: typeof SolucoesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -125,11 +151,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LicenciamentoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/parceiros': {
+      id: '/parceiros'
+      path: '/parceiros'
+      fullPath: '/parceiros'
+      preLoaderRoute: typeof ParceirosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/projetos-de-ti': {
       id: '/projetos-de-ti'
       path: '/projetos-de-ti'
       fullPath: '/projetos-de-ti'
       preLoaderRoute: typeof ProjetosDeTiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solucoes': {
+      id: '/solucoes'
+      path: '/solucoes'
+      fullPath: '/solucoes'
+      preLoaderRoute: typeof SolucoesRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -140,7 +180,9 @@ const rootRouteChildren: RootRouteChildren = {
   CloudServicesRoute: CloudServicesRoute,
   DatabaseServicesRoute: DatabaseServicesRoute,
   LicenciamentoRoute: LicenciamentoRoute,
+  ParceirosRoute: ParceirosRoute,
   ProjetosDeTiRoute: ProjetosDeTiRoute,
+  SolucoesRoute: SolucoesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
