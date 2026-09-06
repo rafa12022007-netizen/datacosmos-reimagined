@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CloudServicesRouteImport } from './routes/cloud-services'
 import { Route as DatabaseServicesRouteImport } from './routes/database-services'
+import { Route as ProjetosDeTiRouteImport } from './routes/projetos-de-ti'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +29,49 @@ const DatabaseServicesRoute = DatabaseServicesRouteImport.update({
   path: '/database-services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProjetosDeTiRoute = ProjetosDeTiRouteImport.update({
+  id: '/projetos-de-ti',
+  path: '/projetos-de-ti',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
+  '/projetos-de-ti': typeof ProjetosDeTiRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
+  '/projetos-de-ti': typeof ProjetosDeTiRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
+  '/projetos-de-ti': typeof ProjetosDeTiRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/cloud-services' | '/database-services'
+  fullPaths: '/' | '/cloud-services' | '/database-services' | '/projetos-de-ti'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/cloud-services' | '/database-services'
-  id: '__root__' | '/' | '/cloud-services' | '/database-services'
+  to: '/' | '/cloud-services' | '/database-services' | '/projetos-de-ti'
+  id:
+    | '__root__'
+    | '/'
+    | '/cloud-services'
+    | '/database-services'
+    | '/projetos-de-ti'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CloudServicesRoute: typeof CloudServicesRoute
   DatabaseServicesRoute: typeof DatabaseServicesRoute
+  ProjetosDeTiRoute: typeof ProjetosDeTiRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +97,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DatabaseServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/projetos-de-ti': {
+      id: '/projetos-de-ti'
+      path: '/projetos-de-ti'
+      fullPath: '/projetos-de-ti'
+      preLoaderRoute: typeof ProjetosDeTiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +111,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CloudServicesRoute: CloudServicesRoute,
   DatabaseServicesRoute: DatabaseServicesRoute,
+  ProjetosDeTiRoute: ProjetosDeTiRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
