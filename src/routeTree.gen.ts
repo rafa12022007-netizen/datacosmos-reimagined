@@ -10,16 +10,23 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CertificacoesRouteImport } from './routes/certificacoes'
 import { Route as CloudServicesRouteImport } from './routes/cloud-services'
 import { Route as DatabaseServicesRouteImport } from './routes/database-services'
 import { Route as LicenciamentoRouteImport } from './routes/licenciamento'
 import { Route as ParceirosRouteImport } from './routes/parceiros'
 import { Route as ProjetosDeTiRouteImport } from './routes/projetos-de-ti'
+import { Route as SobreRouteImport } from './routes/sobre'
 import { Route as SolucoesRouteImport } from './routes/solucoes'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CertificacoesRoute = CertificacoesRouteImport.update({
+  id: '/certificacoes',
+  path: '/certificacoes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CloudServicesRoute = CloudServicesRouteImport.update({
@@ -47,6 +54,11 @@ const ProjetosDeTiRoute = ProjetosDeTiRouteImport.update({
   path: '/projetos-de-ti',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SobreRoute = SobreRouteImport.update({
+  id: '/sobre',
+  path: '/sobre',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SolucoesRoute = SolucoesRouteImport.update({
   id: '/solucoes',
   path: '/solucoes',
@@ -55,69 +67,83 @@ const SolucoesRoute = SolucoesRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/certificacoes': typeof CertificacoesRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
   '/parceiros': typeof ParceirosRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/sobre': typeof SobreRoute
   '/solucoes': typeof SolucoesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/certificacoes': typeof CertificacoesRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
   '/parceiros': typeof ParceirosRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/sobre': typeof SobreRoute
   '/solucoes': typeof SolucoesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/certificacoes': typeof CertificacoesRoute
   '/cloud-services': typeof CloudServicesRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
   '/parceiros': typeof ParceirosRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
+  '/sobre': typeof SobreRoute
   '/solucoes': typeof SolucoesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/certificacoes'
     | '/cloud-services'
     | '/database-services'
     | '/licenciamento'
     | '/parceiros'
     | '/projetos-de-ti'
+    | '/sobre'
     | '/solucoes'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/certificacoes'
     | '/cloud-services'
     | '/database-services'
     | '/licenciamento'
     | '/parceiros'
     | '/projetos-de-ti'
+    | '/sobre'
     | '/solucoes'
   id:
     | '__root__'
     | '/'
+    | '/certificacoes'
     | '/cloud-services'
     | '/database-services'
     | '/licenciamento'
     | '/parceiros'
     | '/projetos-de-ti'
+    | '/sobre'
     | '/solucoes'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CertificacoesRoute: typeof CertificacoesRoute
   CloudServicesRoute: typeof CloudServicesRoute
   DatabaseServicesRoute: typeof DatabaseServicesRoute
   LicenciamentoRoute: typeof LicenciamentoRoute
   ParceirosRoute: typeof ParceirosRoute
   ProjetosDeTiRoute: typeof ProjetosDeTiRoute
+  SobreRoute: typeof SobreRoute
   SolucoesRoute: typeof SolucoesRoute
 }
 
@@ -128,6 +154,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/certificacoes': {
+      id: '/certificacoes'
+      path: '/certificacoes'
+      fullPath: '/certificacoes'
+      preLoaderRoute: typeof CertificacoesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cloud-services': {
@@ -165,6 +198,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProjetosDeTiRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sobre': {
+      id: '/sobre'
+      path: '/sobre'
+      fullPath: '/sobre'
+      preLoaderRoute: typeof SobreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solucoes': {
       id: '/solucoes'
       path: '/solucoes'
@@ -177,11 +217,13 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CertificacoesRoute: CertificacoesRoute,
   CloudServicesRoute: CloudServicesRoute,
   DatabaseServicesRoute: DatabaseServicesRoute,
   LicenciamentoRoute: LicenciamentoRoute,
   ParceirosRoute: ParceirosRoute,
   ProjetosDeTiRoute: ProjetosDeTiRoute,
+  SobreRoute: SobreRoute,
   SolucoesRoute: SolucoesRoute,
 }
 export const routeTree = rootRouteImport
