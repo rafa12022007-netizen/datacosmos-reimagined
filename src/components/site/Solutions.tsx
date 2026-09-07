@@ -1,9 +1,10 @@
 import { motion } from "motion/react";
+import { Link } from "@tanstack/react-router";
 import { ArrowRight, Cloud, Database, Server, ShieldCheck } from "lucide-react";
 import { services } from "@/lib/site-data";
 import { SectionTitle } from "./Primitives";
 
-const icons = { cloud: Cloud, database: Database, server: Server, shield: ShieldCheck };
+const icons = { cloud: Cloud, database: Database, server: Server, shield: ShieldCheck } as const;
 
 export function Solutions() {
   return (
@@ -37,9 +38,9 @@ export function Solutions() {
                 </p>
                 <h3 className="mt-2 text-xl font-bold tracking-tight text-foreground">{s.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
-                <a
-                  href="mailto:comercial@datacosmos.com.br"
-                  className="mt-auto pt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary"
+                <Link
+                  to={s.to}
+                  className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-primary"
                   aria-label={`Conheça a solução ${s.title}`}
                 >
                   Conheça a solução
@@ -47,7 +48,7 @@ export function Solutions() {
                     className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                     aria-hidden="true"
                   />
-                </a>
+                </Link>
               </motion.article>
             );
           })}

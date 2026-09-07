@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
+import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import { CONTACT_HREF, cloudProviders } from "@/lib/site-data";
+import { cloudProviders } from "@/lib/site-data";
 import { Eyebrow, Reveal } from "./Primitives";
 
 export function CloudServices() {
@@ -16,16 +17,16 @@ export function CloudServices() {
             Soluções de infraestrutura cloud sob medida para escalar, inovar e garantir a eficiência
             operacional do seu negócio.
           </p>
-          <a
-            href={CONTACT_HREF}
+          <Link
+            to="/cloud-services"
             className="group mt-8 inline-flex min-h-13 items-center gap-2 rounded-full bg-primary px-7 text-base font-semibold text-primary-foreground shadow-soft transition-all duration-300 hover:bg-primary-light hover:shadow-glow"
           >
-            Fale com um especialista
+            Conheça o Cloud Services
             <ArrowRight
               className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
               aria-hidden="true"
             />
-          </a>
+          </Link>
         </Reveal>
 
         <div className="grid min-w-0 grid-cols-2 gap-4 sm:gap-5">

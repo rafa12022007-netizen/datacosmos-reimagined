@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
+import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import { BLOG_URL, blogPosts } from "@/lib/site-data";
+import { blogPosts } from "@/lib/site-data";
 import { SectionTitle } from "./Primitives";
 
 export function Blog() {
@@ -13,10 +14,8 @@ export function Blog() {
             title="Conteúdo técnico do nosso blog"
             className="max-w-2xl"
           />
-          <a
-            href={BLOG_URL}
-            target="_blank"
-            rel="noreferrer"
+          <Link
+            to="/blog"
             className="group inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-primary"
           >
             Acesse nosso blog
@@ -24,7 +23,7 @@ export function Blog() {
               className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
               aria-hidden="true"
             />
-          </a>
+          </Link>
         </div>
 
         <div className="mt-[clamp(2rem,4vw,3.5rem)] grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
