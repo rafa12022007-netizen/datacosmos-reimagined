@@ -131,7 +131,7 @@ export function Hero() {
           <motion.div
             {...float(0)}
             aria-hidden="true"
-            className="absolute -left-4 bottom-24 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block lg:-left-14"
+            className="absolute bottom-8 left-0 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-soft xl:block xl:-left-20"
           >
             <p className="text-[0.65rem] font-semibold uppercase tracking-wider text-muted-foreground">
               Ambientes críticos
@@ -142,7 +142,7 @@ export function Hero() {
           <motion.div
             {...float(1.5)}
             aria-hidden="true"
-            className="absolute -bottom-6 -right-4 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-soft sm:block lg:-right-8"
+            className="absolute -bottom-8 right-0 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-soft xl:block xl:-right-10"
           >
             <div className="flex items-center gap-2">
               <Database className="h-4 w-4 text-primary" />
