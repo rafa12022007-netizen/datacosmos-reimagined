@@ -30,7 +30,7 @@ export function ServicePage({
         >
           Falar com consultor
           <ArrowRight
-            className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+            className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-active:translate-x-1"
             aria-hidden="true"
           />
         </Link>
@@ -110,7 +110,7 @@ export function ServicePage({
                 whileTap={{ scale: 0.98 }}
                   className="group min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
                 >
-                  <span className="grid h-11 w-11 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
+                  <span className="grid h-11 w-11 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground group-active:bg-primary group-active:text-primary-foreground">
                     <OtherIcon className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <h3 className="mt-4 text-lg font-bold text-foreground">{s.title}</h3>
@@ -121,7 +121,7 @@ export function ServicePage({
                   >
                     Conheça a solução
                     <ArrowRight
-                      className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                      className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-active:translate-x-1"
                       aria-hidden="true"
                     />
                   </Link>

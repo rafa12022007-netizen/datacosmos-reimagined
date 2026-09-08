@@ -31,7 +31,7 @@ export function Solutions() {
                 whileTap={{ scale: 0.98 }}
                 className="group flex h-full flex-col scroll-mt-28 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
               >
-                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
+                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground group-active:bg-primary group-active:text-primary-foreground">
                   <Icon className="h-6 w-6" aria-hidden="true" />
                 </span>
                 <p className="mt-5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-primary">
@@ -46,7 +46,7 @@ export function Solutions() {
                 >
                   Conheça a solução
                   <ArrowRight
-                    className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                    className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-active:translate-x-1"
                     aria-hidden="true"
                   />
                 </Link>

@@ -37,7 +37,7 @@ export function Specialists() {
                 whileTap={{ scale: 0.98 }}
               className="group flex min-w-0 items-start gap-4 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
             >
-              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground group-active:bg-primary group-active:text-primary-foreground">
                 <item.icon className="h-5 w-5" aria-hidden="true" />
               </span>
               <div className="min-w-0">
