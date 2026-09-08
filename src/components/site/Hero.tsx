@@ -70,13 +70,13 @@ export function Hero() {
             >
               Conheça nossas soluções
               <ArrowRight
-                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-active:translate-x-1"
                 aria-hidden="true"
               />
             </Link>
             <Link
               to="/contato"
-              className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full border border-border-strong bg-background px-7 text-base font-semibold text-foreground transition-colors duration-300 hover:border-primary hover:text-primary"
+              className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full border border-border-strong bg-background px-7 text-base font-semibold text-foreground transition-colors duration-300 hover:border-primary active:border-primary hover:text-primary"
             >
               Fale com um especialista
             </Link>

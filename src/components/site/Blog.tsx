@@ -20,7 +20,7 @@ export function Blog() {
           >
             Acesse nosso blog
             <ArrowRight
-              className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+              className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-active:translate-x-1"
               aria-hidden="true"
             />
           </Link>
@@ -32,10 +32,11 @@ export function Blog() {
               key={post.title}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
+              viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.45, delay: i * 0.07 }}
               whileHover={{ y: -6 }}
-              className="group flex min-w-0 flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft transition-colors duration-300 hover:border-primary"
+                whileTap={{ scale: 0.98 }}
+              className="group flex min-w-0 flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
             >
               <div className="aspect-[4/3] w-full overflow-hidden bg-surface">
                 <img
@@ -62,7 +63,7 @@ export function Blog() {
                 >
                   Ler artigo
                   <ArrowRight
-                    className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                    className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-active:translate-x-1"
                     aria-hidden="true"
                   />
                 </a>
