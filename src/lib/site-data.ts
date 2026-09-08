@@ -30,9 +30,17 @@ export const navLinks = [
   { label: "Projetos de TI", to: "/projetos-de-ti" },
   { label: "Licenças de software", to: "/licenciamento" },
   { label: "Quem somos", to: "/sobre" },
+  { label: "Certificações", to: "/certificacoes" },
+  { label: "Parceiros", to: "/parceiros" },
   { label: "Blog", to: "/blog" },
   { label: "Contato", to: "/contato" },
 ] as const;
+
+/** Links principais visíveis no header desktop. */
+export const primaryNavLinks = navLinks.slice(0, 4);
+
+/** Links adicionais, exibidos no menu hambúrguer (desktop e mobile). */
+export const secondaryNavLinks = navLinks.slice(4);
 
 export type ServiceIcon = "cloud" | "database" | "server" | "shield";
 
