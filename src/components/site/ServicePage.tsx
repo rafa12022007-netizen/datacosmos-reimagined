@@ -36,7 +36,7 @@ export function ServicePage({
         </Link>
         <Link
           to="/solucoes"
-          className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full border border-border-strong bg-background px-7 text-base font-semibold text-foreground transition-colors duration-300 hover:border-primary hover:text-primary"
+          className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full border border-border-strong bg-background px-7 text-base font-semibold text-foreground transition-colors duration-300 hover:border-primary active:border-primary hover:text-primary"
         >
           Ver todas as soluções
         </Link>
@@ -83,7 +83,7 @@ export function ServicePage({
                 transition={{ duration: 0.5, delay: i * 0.08, ease: "easeOut" }}
                 whileHover={{ y: -5 }}
                 whileTap={{ scale: 0.98 }}
-                className="min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
+                className="min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
               >
                 <h3 className="text-lg font-bold text-foreground">{h.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{h.text}</p>
@@ -108,7 +108,7 @@ export function ServicePage({
                   transition={{ duration: 0.5, delay: i * 0.08 }}
                   whileHover={{ y: -5 }}
                 whileTap={{ scale: 0.98 }}
-                  className="group min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
+                  className="group min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
                 >
                   <span className="grid h-11 w-11 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
                     <OtherIcon className="h-5 w-5" aria-hidden="true" />

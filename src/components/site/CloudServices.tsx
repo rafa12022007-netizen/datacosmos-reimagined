@@ -39,7 +39,7 @@ export function CloudServices() {
               transition={{ duration: 0.45, delay: i * 0.07 }}
               whileHover={{ y: -5 }}
                 whileTap={{ scale: 0.98 }}
-              className="flex flex-col items-center justify-center gap-3 rounded-3xl border border-border bg-card p-5 shadow-soft transition-colors duration-300 hover:border-primary sm:p-7"
+              className="flex flex-col items-center justify-center gap-3 rounded-3xl border border-border bg-card p-5 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary sm:p-7"
             >
               <img
                 src={p.logo}

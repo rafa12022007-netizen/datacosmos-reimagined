@@ -24,7 +24,7 @@ export function Partners({ showTitle = true }: { showTitle?: boolean }) {
               transition={{ duration: 0.45, delay: Math.min(i, 8) * 0.05 }}
               whileHover={{ y: -4 }}
                 whileTap={{ scale: 0.98 }}
-              className="flex h-20 min-w-0 items-center justify-center rounded-2xl border border-border bg-card p-4 shadow-soft transition-colors duration-300 hover:border-primary sm:h-24"
+              className="flex h-20 min-w-0 items-center justify-center rounded-2xl border border-border bg-card p-4 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary sm:h-24"
             >
               <img
                 src={p.logo}

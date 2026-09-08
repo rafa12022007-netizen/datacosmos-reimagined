@@ -36,7 +36,7 @@ export function Blog() {
               transition={{ duration: 0.45, delay: i * 0.07 }}
               whileHover={{ y: -6 }}
                 whileTap={{ scale: 0.98 }}
-              className="group flex min-w-0 flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft transition-colors duration-300 hover:border-primary"
+              className="group flex min-w-0 flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
             >
               <div className="aspect-[4/3] w-full overflow-hidden bg-surface">
                 <img

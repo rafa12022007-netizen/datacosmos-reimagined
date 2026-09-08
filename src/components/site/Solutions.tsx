@@ -29,7 +29,7 @@ export function Solutions() {
                 transition={{ duration: 0.45, delay: i * 0.07, ease: "easeOut" }}
                 whileHover={{ y: -6 }}
                 whileTap={{ scale: 0.98 }}
-                className="group flex h-full flex-col scroll-mt-28 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
+                className="group flex h-full flex-col scroll-mt-28 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
               >
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
                   <Icon className="h-6 w-6" aria-hidden="true" />
