@@ -79,9 +79,10 @@ export function ServicePage({
                 key={h.title}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
+                viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.5, delay: i * 0.08, ease: "easeOut" }}
                 whileHover={{ y: -5 }}
+                whileTap={{ scale: 0.98 }}
                 className="min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
               >
                 <h3 className="text-lg font-bold text-foreground">{h.title}</h3>
@@ -103,9 +104,10 @@ export function ServicePage({
                   key={s.id}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
+                  viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
                   transition={{ duration: 0.5, delay: i * 0.08 }}
                   whileHover={{ y: -5 }}
+                whileTap={{ scale: 0.98 }}
                   className="group min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
                 >
                   <span className="grid h-11 w-11 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">

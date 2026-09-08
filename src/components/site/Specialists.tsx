@@ -31,9 +31,10 @@ export function Specialists() {
               key={item.title}
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.45, delay: i * 0.06 }}
               whileHover={{ y: -4 }}
+                whileTap={{ scale: 0.98 }}
               className="group flex min-w-0 items-start gap-4 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
             >
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-surface text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">

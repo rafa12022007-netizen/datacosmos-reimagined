@@ -35,9 +35,10 @@ export function CloudServices() {
               key={p.name}
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.45, delay: i * 0.07 }}
               whileHover={{ y: -5 }}
+                whileTap={{ scale: 0.98 }}
               className="flex flex-col items-center justify-center gap-3 rounded-3xl border border-border bg-card p-5 shadow-soft transition-colors duration-300 hover:border-primary sm:p-7"
             >
               <img
