@@ -171,6 +171,18 @@
   background-size: 56px 56px;
 }
 
+@utility btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover,
+  &:active {
+    background-color: var(--color-green);
+    transform: scale(1.02);
+  }
+}
+
 @utility section-y {
   padding-block: clamp(3.5rem, 8vw, 7rem);
 }
