@@ -26,7 +26,7 @@ export function ServicePage({
       <PageHero eyebrow={service.category} title={service.title} description={service.description}>
         <Link
           to="/contato"
-          className="group inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-primary px-7 text-base font-semibold text-primary-foreground shadow-soft transition-all duration-300 hover:bg-primary-light hover:shadow-glow"
+          className="group inline-flex min-h-13 items-center justify-center gap-2 rounded-full btn-primary px-7 text-base font-semibold shadow-soft hover:shadow-glow"
         >
           Falar com consultor
           <ArrowRight
