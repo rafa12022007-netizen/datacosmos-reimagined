@@ -32,6 +32,8 @@
   --color-primary-light: var(--primary-light);
   --color-primary-dark: var(--primary-dark);
   --color-primary-glow: var(--primary-glow);
+  --color-green: var(--green);
+  --color-green-foreground: var(--green-foreground);
   --color-surface: var(--surface);
   --color-surface-strong: var(--surface-strong);
   --color-secondary: var(--secondary);
