@@ -102,7 +102,7 @@ function ContatoPage() {
 
               <button
                 type="submit"
-                className="mt-6 inline-flex min-h-13 w-full items-center justify-center rounded-full bg-primary px-7 text-base font-semibold text-primary-foreground shadow-soft transition-all duration-300 hover:bg-primary-light hover:shadow-glow sm:w-auto"
+                className="mt-6 inline-flex min-h-13 w-full items-center justify-center rounded-full btn-primary px-7 text-base font-semibold shadow-soft hover:shadow-glow sm:w-auto"
               >
                 Enviar
               </button>

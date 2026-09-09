@@ -32,6 +32,8 @@
   --color-primary-light: var(--primary-light);
   --color-primary-dark: var(--primary-dark);
   --color-primary-glow: var(--primary-glow);
+  --color-green: var(--green);
+  --color-green-foreground: var(--green-foreground);
   --color-surface: var(--surface);
   --color-surface-strong: var(--surface-strong);
   --color-secondary: var(--secondary);
@@ -71,6 +73,9 @@
   --primary-light: oklch(0.538 0.232 293.7);
   --primary-glow: oklch(0.651 0.211 295.5);
   --primary-dark: oklch(0.254 0.122 295.4);
+
+  --green: #16a34a;
+  --green-foreground: oklch(0.99 0.003 300);
 
   --surface: oklch(0.968 0.018 300.1);
   --surface-strong: oklch(0.937 0.029 301);
@@ -164,6 +169,18 @@
     linear-gradient(to right, oklch(0.416 0.21 293.4 / 0.07) 1px, transparent 1px),
     linear-gradient(to bottom, oklch(0.416 0.21 293.4 / 0.07) 1px, transparent 1px);
   background-size: 56px 56px;
+}
+
+@utility btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover,
+  &:active {
+    background-color: var(--color-green);
+    transform: scale(1.02);
+  }
 }
 
 @utility section-y {

@@ -93,7 +93,7 @@ export function Header() {
 
         <Link
           to="/contato"
-          className="ml-auto hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-soft transition-all duration-300 hover:bg-primary-light hover:shadow-glow lg:ml-2 lg:flex"
+          className="ml-auto hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full btn-primary px-5 py-2.5 text-sm font-semibold shadow-soft hover:shadow-glow lg:ml-2 lg:flex"
         >
           Fale com um especialista
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -166,7 +166,7 @@ export function Header() {
                 <Link
                   to="/contato"
                   onClick={() => setOpen(false)}
-                  className="mt-6 flex min-h-13 items-center justify-center gap-2 rounded-full bg-primary px-6 text-base font-semibold text-primary-foreground shadow-soft"
+                  className="mt-6 flex min-h-13 items-center justify-center gap-2 rounded-full btn-primary px-6 text-base font-semibold shadow-soft"
                 >
                   Fale com um especialista
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
