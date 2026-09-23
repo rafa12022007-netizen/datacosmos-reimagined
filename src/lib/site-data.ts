@@ -124,32 +124,3 @@ export const extraPosts = [
   { id: "oracleDevops", href: BLOG_URL },
   { id: "dataLake", href: BLOG_URL },
 ] as const;
-
-  {
-    title: "Licenciamento Oracle na Oracle Cloud: principais dúvidas respondidas",
-    category: "Licenciamento",
-    date: "30 de jul. de 2025",
-    readingTime: "7 min de leitura",
-    excerpt:
-      "Nos últimos anos, cada vez mais empresas têm migrado suas operações para a nuvem em busca de flexibilidade, inovação e redução de custos...",
-    href: BLOG_URL,
-  },
-  {
-    title: "7 dicas de Oracle Cloud DevOps para automatizar deployments",
-    category: "Cloud",
-    date: "30 de jul. de 2025",
-    readingTime: "5 min de leitura",
-    excerpt:
-      "Na rotina de equipes de tecnologia, a automação de deployments faz diferença. Se antes lançar uma nova versão levava semanas e exigia...",
-    href: BLOG_URL,
-  },
-  {
-    title: "Data Lake: guia completo para entender, usar e comparar sistemas",
-    category: "Dados",
-    date: "29 de jul. de 2025",
-    readingTime: "9 min de leitura",
-    excerpt:
-      "Soluções para lidar com a explosão de dados nunca foram tão discutidas. Empresas de todos os portes, inclusive aquelas que buscam...",
-    href: BLOG_URL,
-  },
-];
