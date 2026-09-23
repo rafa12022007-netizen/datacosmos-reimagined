@@ -390,4 +390,4 @@ export const pt = {
       phoneCardText: "Prefere falar por telefone? Envie uma mensagem e retornamos a ligação.",
     },
   },
-} as const;
+};

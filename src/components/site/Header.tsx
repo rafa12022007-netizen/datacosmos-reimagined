@@ -1,17 +1,25 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Menu, X, ArrowRight } from "lucide-react";
+import { Menu, X, ArrowRight, ChevronDown, Headset } from "lucide-react";
 import logo from "@/assets/datacosmos-logo.png";
 import { navLinks, primaryNavLinks, secondaryNavLinks } from "@/lib/site-data";
+import { useT } from "@/lib/i18n";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { cn } from "@/lib/utils";
 
+/** Links exibidos diretamente na barra desktop (Soluções vira dropdown). */
+const desktopLinks = secondaryNavLinks.filter((l) => l.to !== "/contato" && l.to !== "/licenciamento");
+
 export function Header() {
+  const t = useT();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [solutionsOpen, setSolutionsOpen] = useState(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const panelRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const solutionsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -22,6 +30,7 @@ export function Header() {
 
   useEffect(() => {
     setOpen(false);
+    setSolutionsOpen(false);
   }, [pathname]);
 
   useEffect(() => {
@@ -32,19 +41,26 @@ export function Header() {
   }, [open]);
 
   useEffect(() => {
-    if (!open) return;
+    if (!open && !solutionsOpen) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") {
+        setOpen(false);
+        setSolutionsOpen(false);
+      }
     };
     const onPointerDown = (e: PointerEvent) => {
       const target = e.target as Node;
       if (
+        open &&
         panelRef.current &&
         !panelRef.current.contains(target) &&
         buttonRef.current &&
         !buttonRef.current.contains(target)
       ) {
         setOpen(false);
+      }
+      if (solutionsOpen && solutionsRef.current && !solutionsRef.current.contains(target)) {
+        setSolutionsOpen(false);
       }
     };
     document.addEventListener("keydown", onKeyDown);
@@ -53,7 +69,10 @@ export function Header() {
       document.removeEventListener("keydown", onKeyDown);
       document.removeEventListener("pointerdown", onPointerDown);
     };
-  }, [open]);
+  }, [open, solutionsOpen]);
+
+  const navLinkClass =
+    "whitespace-nowrap rounded-md px-2.5 py-2 text-[0.85rem] font-medium text-muted-foreground transition-colors hover:text-primary";
 
   return (
     <header
@@ -64,39 +83,92 @@ export function Header() {
           : "border-b border-transparent bg-background/0",
       )}
     >
-      <div className="container-page flex h-16 items-center gap-3 md:h-20">
-        <Link to="/" className="flex shrink-0 items-center" aria-label="Datacosmos — página inicial">
+      <div className="container-page flex h-16 items-center gap-2 md:h-20 sm:gap-3">
+        <Link to="/" className="flex shrink-0 items-center" aria-label={t.common.homeAria}>
           <img
             src={logo}
-            alt="Datacosmos — Database and Cloud Services"
+            alt={t.common.logoAlt}
             width={594}
             height={86}
-            className="h-7 w-auto md:h-8"
+            className="h-6 w-auto sm:h-7 md:h-8"
           />
         </Link>
 
-        <nav aria-label="Navegação principal" className="ml-auto hidden lg:block">
-          <ul className="flex flex-nowrap items-center gap-1">
-            {primaryNavLinks.map((l) => (
+        {/* Navegação desktop — sem hambúrguer */}
+        <nav aria-label={t.common.mainNav} className="ml-auto hidden lg:block">
+          <ul className="flex flex-nowrap items-center gap-0.5">
+            <li className="shrink-0">
+              <Link to="/" activeOptions={{ exact: true }} activeProps={{ className: "text-primary" }} className={navLinkClass}>
+                {t.common.home}
+              </Link>
+            </li>
+
+            <li className="relative shrink-0" ref={solutionsRef}>
+              <button
+                type="button"
+                onClick={() => setSolutionsOpen((v) => !v)}
+                aria-expanded={solutionsOpen}
+                aria-controls="menu-solucoes"
+                className={cn(navLinkClass, "inline-flex items-center gap-1")}
+              >
+                {t.nav["/solucoes"]}
+                <ChevronDown
+                  className={cn("h-3.5 w-3.5 transition-transform duration-300", solutionsOpen && "rotate-180")}
+                  aria-hidden="true"
+                />
+              </button>
+
+              <AnimatePresence>
+                {solutionsOpen ? (
+                  <motion.ul
+                    id="menu-solucoes"
+                    initial={{ opacity: 0, y: -8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -8 }}
+                    transition={{ duration: 0.25, ease: "easeOut" }}
+                    className="absolute left-0 top-full z-50 mt-2 w-64 rounded-2xl border border-border bg-background p-2 shadow-glow"
+                  >
+                    {[{ to: "/solucoes" } as const, ...primaryNavLinks.slice(1), { to: "/licenciamento" } as const].map(
+                      (l) => (
+                        <li key={l.to}>
+                          <Link
+                            to={l.to}
+                            onClick={() => setSolutionsOpen(false)}
+                            activeProps={{ className: "text-primary bg-surface" }}
+                            className="flex min-h-11 items-center justify-between rounded-xl px-3 py-2 text-[0.9rem] font-semibold text-foreground transition-colors hover:bg-surface hover:text-primary"
+                          >
+                            {l.to === "/solucoes" ? t.common.seeAllSolutions : t.nav[l.to]}
+                            <ArrowRight className="h-4 w-4 text-primary" aria-hidden="true" />
+                          </Link>
+                        </li>
+                      ),
+                    )}
+                  </motion.ul>
+                ) : null}
+              </AnimatePresence>
+            </li>
+
+            {desktopLinks.map((l) => (
               <li key={l.to} className="shrink-0">
-                <Link
-                  to={l.to}
-                  activeProps={{ className: "text-primary" }}
-                  className="whitespace-nowrap rounded-md px-3 py-2 text-[0.85rem] font-medium text-muted-foreground transition-colors hover:text-primary"
-                >
-                  {l.label}
+                <Link to={l.to} activeProps={{ className: "text-primary" }} className={navLinkClass}>
+                  {t.nav[l.to]}
                 </Link>
               </li>
             ))}
           </ul>
         </nav>
 
+        <LanguageSwitcher className="ml-auto lg:ml-3" />
+
+        {/* CTA compacto: ícone + texto no desktop, só ícone em telas pequenas */}
         <Link
           to="/contato"
-          className="ml-auto hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full btn-primary px-5 py-2.5 text-sm font-semibold shadow-soft hover:shadow-glow lg:ml-2 lg:flex"
+          title={t.common.talkToSpecialist}
+          aria-label={t.common.talkToSpecialist}
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full btn-primary shadow-soft hover:shadow-glow lg:flex lg:h-auto lg:w-auto lg:items-center lg:gap-2 lg:px-4 lg:py-2 lg:text-[0.8rem] lg:font-semibold"
         >
-          Fale com um especialista
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          <Headset className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span className="hidden lg:inline whitespace-nowrap">{t.common.talkToSpecialist}</span>
         </Link>
 
         <button
@@ -105,11 +177,8 @@ export function Header() {
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
           aria-controls="menu-principal"
-          aria-label={open ? "Fechar menu" : "Abrir menu"}
-          className={cn(
-            "grid h-11 w-11 shrink-0 place-items-center rounded-full bg-surface text-primary transition-colors hover:bg-surface-strong lg:ml-1",
-            "ml-auto lg:ml-1",
-          )}
+          aria-label={open ? t.common.closeMenu : t.common.openMenu}
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-surface text-primary transition-colors hover:bg-surface-strong lg:hidden"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -118,14 +187,13 @@ export function Header() {
       <AnimatePresence>
         {open && (
           <>
-            {/* Overlay para fechar ao clicar fora (desktop) */}
             <motion.div
               key="menu-overlay"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.25 }}
-              className="fixed inset-0 top-16 z-40 bg-foreground/10 backdrop-blur-[2px] md:top-20"
+              className="fixed inset-0 top-16 z-40 bg-foreground/10 backdrop-blur-[2px] md:top-20 lg:hidden"
               aria-hidden="true"
               onClick={() => setOpen(false)}
             />
@@ -137,12 +205,11 @@ export function Header() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.3, ease: "easeOut" }}
-              className="absolute inset-x-0 top-full z-50 lg:inset-x-auto lg:right-[clamp(1rem,4vw,2.5rem)] lg:w-80 lg:rounded-2xl lg:border lg:border-border lg:bg-background lg:shadow-glow"
+              className="absolute inset-x-0 top-full z-50 lg:hidden"
             >
-              {/* Mobile: todos os links */}
               <nav
-                aria-label="Navegação móvel"
-                className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-background px-[clamp(1rem,4vw,2.5rem)] pb-8 pt-4 lg:hidden"
+                aria-label={t.common.mobileNav}
+                className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-background px-[clamp(1rem,4vw,2.5rem)] pb-8 pt-4"
               >
                 <ul className="flex flex-col">
                   {navLinks.map((l, i) => (
@@ -157,7 +224,7 @@ export function Header() {
                         onClick={() => setOpen(false)}
                         className="flex min-h-13 items-center justify-between border-b border-border py-3 text-lg font-semibold text-foreground transition-colors hover:text-primary"
                       >
-                        {l.label}
+                        {t.nav[l.to]}
                         <ArrowRight className="h-4 w-4 text-primary" aria-hidden="true" />
                       </Link>
                     </motion.li>
@@ -168,33 +235,10 @@ export function Header() {
                   onClick={() => setOpen(false)}
                   className="mt-6 flex min-h-13 items-center justify-center gap-2 rounded-full btn-primary px-6 text-base font-semibold shadow-soft"
                 >
-                  Fale com um especialista
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <Headset className="h-4 w-4" aria-hidden="true" />
+                  {t.common.talkToSpecialist}
                 </Link>
-              </nav>
-
-              {/* Desktop: links adicionais */}
-              <nav aria-label="Navegação adicional" className="hidden p-3 lg:block">
-                <ul className="flex flex-col">
-                  {secondaryNavLinks.map((l, i) => (
-                    <motion.li
-                      key={l.to}
-                      initial={{ opacity: 0, y: 6 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ duration: 0.25, delay: 0.03 * i }}
-                    >
-                      <Link
-                        to={l.to}
-                        onClick={() => setOpen(false)}
-                        activeProps={{ className: "text-primary bg-surface" }}
-                        className="flex min-h-11 items-center justify-between rounded-xl px-4 py-2.5 text-[0.95rem] font-semibold text-foreground transition-colors hover:bg-surface hover:text-primary"
-                      >
-                        {l.label}
-                        <ArrowRight className="h-4 w-4 text-primary" aria-hidden="true" />
-                      </Link>
-                    </motion.li>
-                  ))}
-                </ul>
+                <LanguageSwitcher className="mt-5" />
               </nav>
             </motion.div>
           </>
