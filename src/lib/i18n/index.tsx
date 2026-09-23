@@ -6,7 +6,7 @@ import type { Dict } from "./types";
 export type Lang = "pt" | "en";
 export type { Dict };
 
-const dicts: Record<Lang, Dict> = { pt: pt as unknown as Dict, en };
+const dicts: Record<Lang, Dict> = { pt, en };
 const STORAGE_KEY = "datacosmos:lang";
 
 type I18nValue = { lang: Lang; setLang: (lang: Lang) => void; t: Dict };
