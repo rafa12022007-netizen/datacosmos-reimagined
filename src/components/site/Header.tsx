@@ -19,7 +19,7 @@ export function Header() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const panelRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
-  const solutionsRef = useRef<HTMLDivElement>(null);
+  const solutionsRef = useRef<HTMLLIElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
