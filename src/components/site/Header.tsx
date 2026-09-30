@@ -215,7 +215,7 @@ export function Header() {
                 className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-background px-[clamp(1rem,4vw,2.5rem)] pb-8 pt-4"
               >
                 <ul className="flex flex-col">
-                  {[{ to: "/" as const }, ...navLinks].map((l, i) => (
+                  {[{ to: "/" as const, label: t.common.home }, ...navLinks.map((l) => ({ to: l.to, label: t.nav[l.to] }))].map((l, i) => (
                     <motion.li
                       key={l.to}
                       initial={{ opacity: 0, y: 8 }}
