@@ -158,7 +158,8 @@ export function Header() {
           </ul>
         </nav>
 
-        <LanguageSwitcher className="ml-auto lg:ml-3" />
+        <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3 lg:ml-3">
+        <LanguageSwitcher className="hidden min-[400px]:inline-flex" />
 
         {/* CTA compacto: ícone + texto no desktop, só ícone em telas pequenas */}
         <Link
