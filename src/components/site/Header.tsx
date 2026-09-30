@@ -227,7 +227,7 @@ export function Header() {
                         onClick={() => setOpen(false)}
                         className="flex min-h-13 items-center justify-between border-b border-border py-3 text-lg font-semibold text-foreground transition-colors hover:text-primary"
                       >
-                        {t.nav[l.to]}
+                        {l.label}
                         <ArrowRight className="h-4 w-4 text-primary" aria-hidden="true" />
                       </Link>
                     </motion.li>
