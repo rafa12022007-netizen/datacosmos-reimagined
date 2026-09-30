@@ -3,6 +3,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Partners } from "@/components/site/Partners";
 import { CloudServices } from "@/components/site/CloudServices";
 import { CTASection } from "@/components/site/CTASection";
+import { useT } from "@/lib/i18n";
 
 const title = "Parceiros | Datacosmos";
 const description =
@@ -23,12 +24,13 @@ export const Route = createFileRoute("/parceiros")({
 });
 
 function ParceirosPage() {
+  const t = useT();
   return (
     <>
       <PageHero
-        eyebrow="Parceiros"
-        title="Parceria com as melhores empresas de tecnologia do mundo"
-        description="Trabalhamos lado a lado com os principais fabricantes de cloud e banco de dados para entregar a solução certa para cada necessidade."
+        eyebrow={t.pages.parceiros.eyebrow}
+        title={t.pages.parceiros.title}
+        description={t.pages.parceiros.description}
       />
       <Partners showTitle={false} />
       <CloudServices />

@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "motion/react";
-import { companyNumbers } from "@/lib/site-data";
+import { companyNumberKeys } from "@/lib/site-data";
+import { useT } from "@/lib/i18n";
 import { PageHero } from "@/components/site/PageHero";
 import { Partners } from "@/components/site/Partners";
 import { CTASection } from "@/components/site/CTASection";
@@ -24,30 +25,33 @@ export const Route = createFileRoute("/certificacoes")({
 });
 
 function CertificacoesPage() {
+  const t = useT();
+  const page = t.pages.certificacoes;
+
   return (
     <>
-      <PageHero
-        eyebrow="Certificações"
-        title="Certificações e números que impressionam"
-        description="Parcerias oficiais com os principais fabricantes de tecnologia e um histórico construído em ambientes corporativos críticos."
-      />
+      <PageHero eyebrow={page.eyebrow} title={page.title} description={page.description} />
 
       <section className="section-y">
         <div className="container-page grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {companyNumbers.map((n, i) => (
-            <motion.div
-              key={n.label}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.5, delay: i * 0.08 }}
-              whileHover={{ y: -5 }}
-              className="min-w-0 rounded-3xl border border-border bg-card p-6 text-center shadow-soft transition-colors duration-300 hover:border-primary"
-            >
-              <p className="text-3xl font-black tracking-tight text-primary sm:text-4xl">{n.value}</p>
-              <p className="mt-2 text-sm font-medium text-muted-foreground">{n.label}</p>
-            </motion.div>
-          ))}
+          {companyNumberKeys.map((key, i) => {
+            const n = page.numbers[key];
+            return (
+              <motion.div
+                key={key}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
+                transition={{ duration: 0.5, delay: i * 0.08 }}
+                whileHover={{ y: -5 }}
+                whileTap={{ scale: 0.98 }}
+                className="min-w-0 rounded-3xl border border-border bg-card p-6 text-center shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
+              >
+                <p className="text-3xl font-black tracking-tight text-primary sm:text-4xl">{n.value}</p>
+                <p className="mt-2 text-sm font-medium text-muted-foreground">{n.label}</p>
+              </motion.div>
+            );
+          })}
         </div>
       </section>
 
