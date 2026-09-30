@@ -90,7 +90,7 @@ export function Header() {
             alt={t.common.logoAlt}
             width={594}
             height={86}
-            className="h-6 w-auto sm:h-7 md:h-8"
+            className="h-5 w-auto min-[380px]:h-6 sm:h-7 md:h-8"
           />
         </Link>
 
@@ -158,7 +158,8 @@ export function Header() {
           </ul>
         </nav>
 
-        <LanguageSwitcher className="ml-auto lg:ml-3" />
+        <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3 lg:ml-3">
+        <LanguageSwitcher className="hidden min-[400px]:inline-flex" />
 
         {/* CTA compacto: ícone + texto no desktop, só ícone em telas pequenas */}
         <Link
@@ -182,7 +183,9 @@ export function Header() {
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
+        </div>
       </div>
+
 
       <AnimatePresence>
         {open && (
@@ -212,7 +215,7 @@ export function Header() {
                 className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-background px-[clamp(1rem,4vw,2.5rem)] pb-8 pt-4"
               >
                 <ul className="flex flex-col">
-                  {navLinks.map((l, i) => (
+                  {[{ to: "/" as const, label: t.common.home }, ...navLinks.map((l) => ({ to: l.to, label: t.nav[l.to] }))].map((l, i) => (
                     <motion.li
                       key={l.to}
                       initial={{ opacity: 0, y: 8 }}
@@ -224,7 +227,7 @@ export function Header() {
                         onClick={() => setOpen(false)}
                         className="flex min-h-13 items-center justify-between border-b border-border py-3 text-lg font-semibold text-foreground transition-colors hover:text-primary"
                       >
-                        {t.nav[l.to]}
+                        {l.label}
                         <ArrowRight className="h-4 w-4 text-primary" aria-hidden="true" />
                       </Link>
                     </motion.li>
