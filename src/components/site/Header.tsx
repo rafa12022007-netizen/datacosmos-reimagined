@@ -90,7 +90,7 @@ export function Header() {
             alt={t.common.logoAlt}
             width={594}
             height={86}
-            className="h-6 w-auto sm:h-7 md:h-8"
+            className="h-5 w-auto min-[380px]:h-6 sm:h-7 md:h-8"
           />
         </Link>
 
