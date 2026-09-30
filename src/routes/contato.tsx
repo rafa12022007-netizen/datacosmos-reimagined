@@ -2,7 +2,8 @@ import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "motion/react";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { ADDRESS, CONTACT_EMAIL, CONTACT_HREF, WHATSAPP_HREF, segments } from "@/lib/site-data";
+import { ADDRESS, CONTACT_EMAIL, CONTACT_HREF, WHATSAPP_HREF, segmentKeys } from "@/lib/site-data";
+import { useT } from "@/lib/i18n";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal, SectionTitle } from "@/components/site/Primitives";
 
@@ -28,15 +29,13 @@ const field =
   "w-full rounded-2xl border border-border bg-background px-4 py-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground focus:border-primary";
 
 function ContatoPage() {
+  const t = useT();
+  const page = t.pages.contato;
   const [sent, setSent] = useState(false);
 
   return (
     <>
-      <PageHero
-        eyebrow="Contato"
-        title="Você tem o problema, a gente tem a solução"
-        description="Entre em contato para explicarmos melhor como podemos ajudar sua empresa a otimizar o uso da cloud e trazer ainda mais resultados."
-      />
+      <PageHero eyebrow={page.eyebrow} title={page.title} description={page.description} />
 
       <section className="section-y">
         <div className="container-page grid items-start gap-[clamp(2rem,5vw,3.5rem)] lg:grid-cols-[1.1fr_1fr]">
@@ -47,56 +46,63 @@ function ContatoPage() {
                 e.preventDefault();
                 const data = new FormData(e.currentTarget);
                 const body = [
-                  `Nome: ${data.get("nome")}`,
-                  `E-mail: ${data.get("email")}`,
-                  `Empresa: ${data.get("empresa")}`,
-                  `Telefone: ${data.get("telefone")}`,
+                  `${page.name}: ${data.get("nome")}`,
+                  `${page.email}: ${data.get("email")}`,
+                  `${page.company}: ${data.get("empresa")}`,
+                  `${page.phone}: ${data.get("telefone")}`,
                   "",
                   String(data.get("mensagem") ?? ""),
                 ].join("\n");
                 window.location.href = `${CONTACT_HREF}?subject=${encodeURIComponent(
-                  "Contato pelo site — Datacosmos",
+                  page.mailSubject,
                 )}&body=${encodeURIComponent(body)}`;
                 setSent(true);
               }}
             >
-              <h2 className="text-xl font-bold text-foreground">Fale com um especialista</h2>
-              <p className="mt-2 text-sm text-muted-foreground">
-                Preencha os dados e um dos nossos consultores entrará em contato.
-              </p>
+              <h2 className="text-xl font-bold text-foreground">{page.formTitle}</h2>
+              <p className="mt-2 text-sm text-muted-foreground">{page.formSubtitle}</p>
 
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
                 <label className="min-w-0 text-sm font-medium text-foreground">
-                  Nome
-                  <input name="nome" required className={`mt-2 ${field}`} placeholder="Seu nome" />
+                  {page.name}
+                  <input
+                    name="nome"
+                    required
+                    className={`mt-2 ${field}`}
+                    placeholder={page.namePlaceholder}
+                    onInvalid={(e) => e.currentTarget.setCustomValidity(page.nameRequired)}
+                    onInput={(e) => e.currentTarget.setCustomValidity("")}
+                  />
                 </label>
                 <label className="min-w-0 text-sm font-medium text-foreground">
-                  E-mail
+                  {page.email}
                   <input
                     name="email"
                     type="email"
                     required
                     className={`mt-2 ${field}`}
-                    placeholder="voce@empresa.com.br"
+                    placeholder={page.emailPlaceholder}
+                    onInvalid={(e) => e.currentTarget.setCustomValidity(page.emailRequired)}
+                    onInput={(e) => e.currentTarget.setCustomValidity("")}
                   />
                 </label>
                 <label className="min-w-0 text-sm font-medium text-foreground">
-                  Empresa
-                  <input name="empresa" className={`mt-2 ${field}`} placeholder="Nome da empresa" />
+                  {page.company}
+                  <input name="empresa" className={`mt-2 ${field}`} placeholder={page.companyPlaceholder} />
                 </label>
                 <label className="min-w-0 text-sm font-medium text-foreground">
-                  Telefone
-                  <input name="telefone" className={`mt-2 ${field}`} placeholder="(11) 90000-0000" />
+                  {page.phone}
+                  <input name="telefone" className={`mt-2 ${field}`} placeholder={page.phonePlaceholder} />
                 </label>
               </div>
 
               <label className="mt-4 block text-sm font-medium text-foreground">
-                Mensagem
+                {page.message}
                 <textarea
                   name="mensagem"
                   rows={5}
                   className={`mt-2 ${field} resize-y`}
-                  placeholder="Como podemos ajudar?"
+                  placeholder={page.messagePlaceholder}
                 />
               </label>
 
@@ -104,12 +110,12 @@ function ContatoPage() {
                 type="submit"
                 className="mt-6 inline-flex min-h-13 w-full items-center justify-center rounded-full btn-primary px-7 text-base font-semibold shadow-soft hover:shadow-glow sm:w-auto"
               >
-                Enviar
+                {page.submit}
               </button>
 
               {sent ? (
                 <p className="mt-4 text-sm font-medium text-primary" role="status">
-                  Obrigado(a)! Abrimos seu e-mail com a mensagem pronta para envio.
+                  {page.sent}
                 </p>
               ) : null}
             </form>
@@ -120,13 +126,13 @@ function ContatoPage() {
               <li>
                 <a
                   href={CONTACT_HREF}
-                  className="flex min-w-0 items-start gap-4 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
+                  className="flex min-w-0 items-start gap-4 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
                 >
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-surface text-primary">
                     <Mail className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <span className="min-w-0">
-                    <span className="block text-sm font-bold text-foreground">Enviar um e-mail agora</span>
+                    <span className="block text-sm font-bold text-foreground">{page.emailCardTitle}</span>
                     <span className="mt-1 block break-all text-sm text-muted-foreground">{CONTACT_EMAIL}</span>
                   </span>
                 </a>
@@ -136,14 +142,14 @@ function ContatoPage() {
                   href={WHATSAPP_HREF}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex min-w-0 items-start gap-4 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary"
+                  className="flex min-w-0 items-start gap-4 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
                 >
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-surface text-primary">
                     <MessageCircle className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <span className="min-w-0">
-                    <span className="block text-sm font-bold text-foreground">Falar por WhatsApp agora</span>
-                    <span className="mt-1 block text-sm text-muted-foreground">Atendimento comercial</span>
+                    <span className="block text-sm font-bold text-foreground">{page.whatsappCardTitle}</span>
+                    <span className="mt-1 block text-sm text-muted-foreground">{page.whatsappCardText}</span>
                   </span>
                 </a>
               </li>
@@ -152,7 +158,7 @@ function ContatoPage() {
                   <MapPin className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-sm font-bold text-foreground">Onde estamos</span>
+                  <span className="block text-sm font-bold text-foreground">{page.addressCardTitle}</span>
                   <span className="mt-1 block text-sm text-muted-foreground">{ADDRESS}</span>
                 </span>
               </li>
@@ -160,9 +166,7 @@ function ContatoPage() {
                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-background text-primary">
                   <Phone className="h-5 w-5" aria-hidden="true" />
                 </span>
-                <span className="min-w-0 text-sm text-muted-foreground">
-                  Prefere falar por telefone? Envie uma mensagem e retornamos a ligação.
-                </span>
+                <span className="min-w-0 text-sm text-muted-foreground">{page.phoneCardText}</span>
               </li>
             </ul>
           </Reveal>
@@ -171,18 +175,18 @@ function ContatoPage() {
 
       <section className="section-y bg-surface/50">
         <div className="container-page">
-          <SectionTitle eyebrow="Segmentos" title="Atendemos a diversos segmentos" align="center" />
+          <SectionTitle eyebrow={t.segments.label} title={t.segments.title} align="center" />
           <div className="mt-[clamp(2rem,4vw,3rem)] grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-            {segments.map((s, i) => (
+            {segmentKeys.map((key, i) => (
               <motion.div
-                key={s}
+                key={key}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
+                viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.45, delay: i * 0.05 }}
                 className="rounded-2xl border border-border bg-card px-4 py-5 text-center text-sm font-semibold uppercase tracking-wide text-foreground shadow-soft"
               >
-                {s}
+                {t.segments.items[key]}
               </motion.div>
             ))}
           </div>
