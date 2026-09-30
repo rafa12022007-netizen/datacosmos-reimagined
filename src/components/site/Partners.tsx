@@ -39,8 +39,6 @@ export function Partners({ showTitle = true }: { showTitle?: boolean }) {
 
       <div
         className="relative mt-[clamp(2rem,4vw,3rem)] w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]"
-        onMouseEnter={() => setPaused(true)}
-        onMouseLeave={() => setPaused(false)}
         onTouchStart={() => setPaused(true)}
         onTouchEnd={() => setPaused(false)}
         onTouchCancel={() => setPaused(false)}

@@ -218,7 +218,7 @@ export const en: Dict = {
     eyebrow: "Partners",
     title: "Partnerships with the best technology companies in the world",
     carouselLabel: "Partner logo carousel",
-    hint: "Hover to pause · drag to browse",
+    hint: "Drag to browse the partners",
   },
 
   blog: {
