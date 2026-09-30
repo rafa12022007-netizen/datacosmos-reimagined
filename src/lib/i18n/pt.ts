@@ -217,7 +217,7 @@ export const pt = {
     eyebrow: "Parceiros",
     title: "Parceria com as melhores empresas de tecnologia do mundo",
     carouselLabel: "Carrossel de logos de parceiros",
-    hint: "Passe o mouse para pausar · arraste para navegar",
+    hint: "Arraste para navegar pelos parceiros",
   },
 
   blog: {
