@@ -20,24 +20,5 @@ export const Route = createFileRoute("/licenciamento")({
 });
 
 function LicenciamentoPage() {
-  return (
-    <ServicePage
-      id="licenciamento"
-      intro="Licenciamento de banco de dados e software com apoio consultivo: entendemos o seu cenário e indicamos o modelo adequado à necessidade real da sua empresa, para produtos Oracle e Microsoft."
-      highlights={[
-        {
-          title: "Apoio consultivo",
-          text: "Analisamos o uso atual e orientamos a decisão antes da compra, sem licenças desnecessárias.",
-        },
-        {
-          title: "Oracle e Microsoft",
-          text: "Experiência prática com os modelos de licenciamento dos dois principais fabricantes.",
-        },
-        {
-          title: "Licenciamento em nuvem",
-          text: "Orientação sobre como as licenças se comportam em ambientes cloud e híbridos.",
-        },
-      ]}
-    />
-  );
+  return <ServicePage id="licenciamento" />;
 }

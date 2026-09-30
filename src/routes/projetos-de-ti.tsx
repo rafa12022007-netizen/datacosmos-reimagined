@@ -20,24 +20,5 @@ export const Route = createFileRoute("/projetos-de-ti")({
 });
 
 function ProjetosPage() {
-  return (
-    <ServicePage
-      id="projetos-de-ti"
-      intro="Analisamos, projetamos e implementamos soluções personalizadas e complexas de infraestrutura, cloud e banco de dados — do desenho da arquitetura à entrega do ambiente em produção."
-      highlights={[
-        {
-          title: "Do diagnóstico à entrega",
-          text: "Levantamento do cenário atual, desenho da solução e execução acompanhada de ponta a ponta.",
-        },
-        {
-          title: "Ambientes críticos",
-          text: "Projetos de alta disponibilidade e segurança para operações que não podem parar.",
-        },
-        {
-          title: "Oracle Database Appliance",
-          text: "Apoio na escolha e no dimensionamento do ODA ideal para a necessidade do seu negócio.",
-        },
-      ]}
-    />
-  );
+  return <ServicePage id="projetos-de-ti" />;
 }
