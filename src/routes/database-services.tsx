@@ -20,24 +20,5 @@ export const Route = createFileRoute("/database-services")({
 });
 
 function DatabaseServicesPage() {
-  return (
-    <ServicePage
-      id="database-services"
-      intro="Administração, sustentação e otimização de bancos de dados em ambientes críticos — Oracle, SQL Server, MySQL, PostgreSQL e ClickHouse — conduzidas por uma equipe de especialistas."
-      highlights={[
-        {
-          title: "Sustentação especializada",
-          text: "Time de DBAs acompanhando o dia a dia da operação e atuando também em situações de alta complexidade.",
-        },
-        {
-          title: "Performance e tuning",
-          text: "Análise minuciosa do ambiente para elevar performance e disponibilidade nos momentos mais críticos.",
-        },
-        {
-          title: "Projetos customizados",
-          text: "Upgrades, migrações e projetos de banco de dados desenhados para a necessidade de cada cliente.",
-        },
-      ]}
-    />
-  );
+  return <ServicePage id="database-services" />;
 }

@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Cloud, Database, Server, ShieldCheck } from "lucide-react";
 import { cloudProviders } from "@/lib/site-data";
+import { useT } from "@/lib/i18n";
 
 const float = (delay: number) => ({
   animate: { y: [0, -10, 0] },
@@ -9,13 +10,15 @@ const float = (delay: number) => ({
 });
 
 const pillars = [
-  { icon: Cloud, label: "Cloud" },
-  { icon: Database, label: "Banco de dados" },
-  { icon: Server, label: "Infraestrutura" },
-  { icon: ShieldCheck, label: "Segurança" },
-];
+  { icon: Cloud, key: "cloud" },
+  { icon: Database, key: "database" },
+  { icon: Server, key: "infrastructure" },
+  { icon: ShieldCheck, key: "security" },
+] as const;
 
 export function Hero() {
+  const t = useT();
+
   return (
     <section className="relative overflow-hidden pb-[clamp(2rem,5vw,3.5rem)] pt-28 md:pt-32">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
@@ -32,7 +35,7 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-surface px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-primary"
           >
-            Cloud • Database • Infrastructure
+            {t.hero.badge}
           </motion.span>
 
           <motion.h1
@@ -41,11 +44,11 @@ export function Hero() {
             transition={{ duration: 0.55, delay: 0.08 }}
             className="heading-hero mt-6 text-foreground"
           >
-            Transformamos sua infraestrutura tecnológica com soluções avançadas de{" "}
+            {t.hero.titleStart}{" "}
             <span className="bg-gradient-to-r from-primary to-primary-glow bg-clip-text text-transparent">
-              banco de dados
+              {t.hero.titleHighlight}
             </span>{" "}
-            e infraestrutura cloud
+            {t.hero.titleEnd}
           </motion.h1>
 
           <motion.p
@@ -54,8 +57,7 @@ export function Hero() {
             transition={{ duration: 0.55, delay: 0.16 }}
             className="body-lead mt-6 max-w-xl text-muted-foreground"
           >
-            Conte com uma equipe de experts em Cloud e Banco de Dados para escalar, inovar e garantir a
-            eficiência operacional do seu negócio.
+            {t.hero.description}
           </motion.p>
 
           <motion.div
@@ -68,7 +70,7 @@ export function Hero() {
               to="/solucoes"
               className="group inline-flex min-h-13 items-center justify-center gap-2 rounded-full btn-primary px-7 text-base font-semibold shadow-soft hover:shadow-glow"
             >
-              Conheça nossas soluções
+              {t.common.knowOurSolutions}
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-active:translate-x-1"
                 aria-hidden="true"
@@ -78,7 +80,7 @@ export function Hero() {
               to="/contato"
               className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full border border-border-strong bg-background px-7 text-base font-semibold text-foreground transition-colors duration-300 hover:border-primary active:border-primary hover:text-primary"
             >
-              Fale com um especialista
+              {t.common.talkToSpecialist}
             </Link>
           </motion.div>
         </div>
@@ -93,33 +95,35 @@ export function Hero() {
             <div aria-hidden="true" className="gradient-brand absolute inset-x-6 -top-3 h-6 rounded-full opacity-20 blur-lg" />
 
             <p className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-primary">
-              Especialistas em
+              {t.hero.specialistsIn}
             </p>
 
             <div className="mt-4 grid grid-cols-2 gap-3">
-              {pillars.map(({ icon: Icon, label }) => (
+              {pillars.map(({ icon: Icon, key }) => (
                 <div
-                  key={label}
+                  key={key}
                   className="flex min-w-0 items-center gap-3 rounded-2xl border border-border bg-surface/60 p-3 sm:p-4"
                 >
                   <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-background text-primary">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <p className="min-w-0 truncate text-sm font-semibold text-foreground">{label}</p>
+                  <p className="min-w-0 truncate text-sm font-semibold text-foreground">
+                    {t.hero.pillars[key]}
+                  </p>
                 </div>
               ))}
             </div>
 
             <div className="mt-5 rounded-2xl border border-border bg-background p-5">
               <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                Trabalhamos com
+                {t.hero.workWith}
               </p>
               <ul className="mt-4 grid grid-cols-2 items-center gap-4">
                 {cloudProviders.map((p) => (
                   <li key={p.name} className="flex h-10 items-center justify-center">
                     <img
                       src={p.logo}
-                      alt={`Logo ${p.name}`}
+                      alt={t.common.logoOf(p.name)}
                       className="max-h-8 w-auto max-w-[80%] object-contain"
                     />
                   </li>
@@ -134,9 +138,9 @@ export function Hero() {
             className="absolute bottom-8 left-0 hidden rounded-2xl border border-border bg-card px-4 py-3 shadow-soft xl:block xl:-left-20"
           >
             <p className="text-[0.65rem] font-semibold uppercase tracking-wider text-muted-foreground">
-              Ambientes críticos
+              {t.hero.floatingOne.label}
             </p>
-            <p className="mt-1 text-sm font-bold text-primary">Monitoramento contínuo</p>
+            <p className="mt-1 text-sm font-bold text-primary">{t.hero.floatingOne.value}</p>
           </motion.div>
 
           <motion.div
@@ -146,9 +150,9 @@ export function Hero() {
           >
             <div className="flex items-center gap-2">
               <Database className="h-4 w-4 text-primary" />
-              <p className="text-sm font-bold text-foreground">Database Services</p>
+              <p className="text-sm font-bold text-foreground">{t.hero.floatingTwo.title}</p>
             </div>
-            <p className="mt-1 text-[0.7rem] text-muted-foreground">Equipe de especialistas</p>
+            <p className="mt-1 text-[0.7rem] text-muted-foreground">{t.hero.floatingTwo.subtitle}</p>
           </motion.div>
         </motion.div>
       </div>

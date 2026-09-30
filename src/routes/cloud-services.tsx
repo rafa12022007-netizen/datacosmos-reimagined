@@ -20,24 +20,5 @@ export const Route = createFileRoute("/cloud-services")({
 });
 
 function CloudServicesPage() {
-  return (
-    <ServicePage
-      id="cloud-services"
-      intro="Nossos especialistas em Cloud garantem uma gestão de infraestrutura robusta, com monitoramento através de dashboards exclusivos para otimizar sua operação — em AWS, Oracle Cloud, Google Cloud e Microsoft Azure."
-      highlights={[
-        {
-          title: "Infraestrutura sob medida",
-          text: "Arquiteturas de IaaS, PaaS e DBaaS desenhadas para a realidade e o orçamento do seu negócio.",
-        },
-        {
-          title: "Migração para a nuvem",
-          text: "Planejamento e execução de migrações com foco em continuidade, segurança e performance.",
-        },
-        {
-          title: "Monitoramento contínuo",
-          text: "Dashboards exclusivos e acompanhamento do ambiente para antecipar problemas antes do impacto.",
-        },
-      ]}
-    />
-  );
+  return <ServicePage id="cloud-services" />;
 }

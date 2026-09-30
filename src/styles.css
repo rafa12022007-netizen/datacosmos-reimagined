@@ -187,6 +187,21 @@
   padding-block: clamp(3.5rem, 8vw, 7rem);
 }
 
+@keyframes marquee-x {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Carrossel infinito dos parceiros (apenas transform — sem recálculo de layout). */
+@utility marquee-track {
+  animation: marquee-x 55s linear infinite;
+  will-change: transform;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
