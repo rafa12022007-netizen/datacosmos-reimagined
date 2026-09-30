@@ -4,6 +4,7 @@ import { companyNumberKeys } from "@/lib/site-data";
 import { useT } from "@/lib/i18n";
 import { PageHero } from "@/components/site/PageHero";
 import { Partners } from "@/components/site/Partners";
+import { CountUp } from "@/components/site/CountUp";
 import { CTASection } from "@/components/site/CTASection";
 
 const title = "Certificações | Datacosmos";
@@ -47,7 +48,9 @@ function CertificacoesPage() {
                 whileTap={{ scale: 0.98 }}
                 className="min-w-0 rounded-3xl border border-border bg-card p-6 text-center shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
               >
-                <p className="text-3xl font-black tracking-tight text-primary sm:text-4xl">{n.value}</p>
+                <p className="text-3xl font-black tracking-tight text-primary sm:text-4xl">
+                  <CountUp value={n.value} />
+                </p>
                 <p className="mt-2 text-sm font-medium text-muted-foreground">{n.label}</p>
               </motion.div>
             );
