@@ -183,7 +183,9 @@ export function Header() {
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
+        </div>
       </div>
+
 
       <AnimatePresence>
         {open && (
