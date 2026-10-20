@@ -10,10 +10,10 @@ const float = (delay: number) => ({
 });
 
 const pillars = [
-  { icon: Cloud, key: "cloud", href: "#cloud-services" },
-  { icon: Database, key: "database", href: "#database-services" },
-  { icon: Server, key: "infrastructure", href: "#projetos-de-ti" },
-  { icon: ShieldCheck, key: "security", href: "#licenciamento" },
+  { icon: Cloud, key: "cloud", href: "#solucao-cloud-services" },
+  { icon: Database, key: "database", href: "#solucao-database-services" },
+  { icon: Server, key: "infrastructure", href: "#solucao-projetos-de-ti" },
+  { icon: ShieldCheck, key: "security", href: "#solucao-licenciamento" },
 ] as const;
 
 
