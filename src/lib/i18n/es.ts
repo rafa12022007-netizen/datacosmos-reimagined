@@ -1,0 +1,50 @@
+import type { Dict } from "./types";
+
+export const es: Dict = {
+  htmlLang: "es",
+  common: {
+    home: "Inicio",
+    homeAria: "Datacosmos — Inicio",
+    logoAlt: "Logotipo de Datacosmos",
+    logoOf: (name: string) => `Logotipo de ${name}`,
+    mainNav: "Navegación principal",
+    knowOurSolutions: "Conoce nuestras soluciones",
+    talkToSpecialist: "Habla con un especialista",
+    knowSolution: "Conoce la solución",
+    viewAllCertifications: "Ver todas las certificaciones",
+    readArticle: "Leer artículo",
+    openArticleExternal: "Abrir artículo en una nueva pestaña",
+    language: "Idioma",
+    languagePt: "Portugués",
+    languageEn: "Inglés",
+    languageEs: "Español",
+  },
+  nav: {
+    "/solucoes": "Soluciones",
+    "/cloud-services": "Cloud Services",
+    "/database-services": "Database Services",
+    "/projetos-de-ti": "Proyectos de TI",
+    "/licenciamento": "Licenciamiento",
+    "/sobre": "Acerca de",
+    "/certificacoes": "Certificaciones",
+    "/parceiros": "Socios",
+    "/blog": "Blog",
+    "/contato": "Contacto",
+  },
+  hero: {
+    badge: "Líder en Datos y Cloud",
+    titleStart: "Evolucione su infraestructura con",
+    titleHighlight: "excelencia y seguridad",
+    titleEnd: "en la nube.",
+    description:
+      "Transformamos su infraestructura tecnológica con soluciones avanzadas de bases de dados y cloud computing.",
+    specialistsIn: "Especialistas en",
+    workWith: "Trabajamos con",
+    pillars: {
+      cloud: "Cloud",
+      database: "Bases de datos",
+      infrastructure: "Infraestructura",
+      security: "Seguridad",
+    },
+  },    
+};
