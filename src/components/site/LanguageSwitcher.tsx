@@ -1,10 +1,11 @@
-import { Globe } from "lucide-react";
+mport { Globe } from "lucide-react";
 import { useI18n, type Lang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 const options: { value: Lang; short: string }[] = [
   { value: "pt", short: "PT" },
   { value: "en", short: "EN" },
+  { value: "es", short: "ES" }
 ];
 
 export function LanguageSwitcher({ className }: { className?: string }) {
@@ -28,7 +29,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             type="button"
             onClick={() => setLang(o.value)}
             aria-pressed={active}
-            aria-label={o.value === "pt" ? t.common.languagePt : t.common.languageEn}
+            aria-label={  o.value === "pt"  ? t.common.languagePt : o.value === "en" ? t.common.languageEn : t.common.languageEs}
             className={cn(
               "rounded-full px-2.5 py-1 text-[0.7rem] font-bold uppercase tracking-wide transition-colors duration-300",
               active
