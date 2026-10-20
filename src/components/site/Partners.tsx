@@ -7,8 +7,8 @@ import { SectionTitle } from "./Primitives";
 interface PartnerCardProps {
   name: string;
   logo: string;
-  href?: string;
-  ariaHidden?: boolean;
+  href?: string | undefined;
+  ariaHidden?: boolean | undefined;
 }
 
 function PartnerCard({ name, logo, href, ariaHidden }: PartnerCardProps) {
