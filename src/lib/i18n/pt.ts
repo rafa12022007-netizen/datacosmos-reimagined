@@ -14,7 +14,7 @@ export const pt = {
     "/sobre": "Quem somos",
     "/certificacoes": "Certificações",
     "/parceiros": "Parceiros",
-    "/blog": "Blog",
+    "/blog": "Notícias",
     "/contato": "Contato",
   },
 
@@ -223,8 +223,8 @@ export const pt = {
 
   blog: {
     eyebrow: "Dicas, novidades e materiais ricos",
-    title: "Conteúdo técnico do nosso blog",
-    cta: "Acesse nosso blog",
+    title: "Notícias e conteúdo técnico",
+    cta: "Acesse nossas notícias",
     readArticleOf: (title: string) => `Ler artigo: ${title}`,
     posts: {
       clickhousePipeline: {
@@ -357,8 +357,8 @@ export const pt = {
         "Trabalhamos lado a lado com os principais fabricantes de cloud e banco de dados para entregar a solução certa para cada necessidade.",
     },
     blog: {
-      eyebrow: "Blog",
-      title: "Bem-vindos ao blog da Datacosmos",
+      eyebrow: "Notícias",
+      title: "Bem-vindos às notícias da Datacosmos",
       description:
         "Dicas, novidades e materiais ricos produzidos pelos nossos especialistas em cloud e banco de dados.",
     },
