@@ -36,6 +36,7 @@ export const pt = {
     language: "Idioma",
     languagePt: "Português",
     languageEn: "Inglês",
+    languageEs: "Espanhol",
     logoOf: (name: string) => `Logo ${name}`,
   },
 
