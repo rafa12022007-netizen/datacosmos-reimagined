@@ -25,7 +25,7 @@ export function Solutions() {
             const copy = t.services[s.id];
             return (
               <motion.article
-                id={s.id}
+                id={`solucao-${s.id}`}
                 key={s.id}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
