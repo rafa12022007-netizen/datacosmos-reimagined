@@ -62,24 +62,30 @@ export const services = [
 ] as const satisfies readonly { id: ServiceId; to: NavPath; icon: ServiceIcon }[];
 
 export const cloudProviders = [
-  { name: "AWS", logo: aws },
-  { name: "Oracle Cloud", logo: oracle },
-  { name: "Google Cloud", logo: googlecloud },
-  { name: "Microsoft Azure", logo: microsoft },
+  { name: "AWS", logo: aws, href: "https://aws.amazon.com/pt/" },
+  { name: "Oracle Cloud", logo: oracle, href: "https://www.oracle.com/br/cloud/" },
+  { name: "Google Cloud", logo: googlecloud, href: "https://cloud.google.com/?hl=pt-BR" },
+  { name: "Microsoft Azure", logo: microsoft, href: "https://azure.microsoft.com/pt-br/" },
 ];
 
-export const partners = [
-  { name: "AWS", logo: aws },
-  { name: "Oracle", logo: oracle },
-  { name: "Google Cloud", logo: googlecloud },
-  { name: "Microsoft", logo: microsoft },
-  { name: "Red Hat", logo: redhat },
-  { name: "MongoDB", logo: mongodb },
-  { name: "PostgreSQL", logo: postgresql },
-  { name: "MySQL", logo: mysql },
-  { name: "ClickHouse", logo: clickhouse },
-  { name: "New Relic", logo: newrelic },
-  { name: "SkyCluster", logo: skycluster },
+export interface PartnerItem {
+  name: string;
+  logo: string;
+  href?: string;
+}
+
+export const partners: PartnerItem[] = [
+  { name: "AWS", logo: aws, href: "https://aws.amazon.com/pt/" },
+  { name: "Oracle", logo: oracle, href: "https://www.oracle.com/br/" },
+  { name: "Google Cloud", logo: googlecloud, href: "https://cloud.google.com/?hl=pt-BR" },
+  { name: "Microsoft", logo: microsoft, href: "https://www.microsoft.com/pt-br/" },
+  { name: "Red Hat", logo: redhat, href: "https://www.redhat.com/pt-br" },
+  { name: "MongoDB", logo: mongodb, href: "https://www.mongodb.com/pt-br" },
+  { name: "PostgreSQL", logo: postgresql, href: "https://www.postgresql.org/" },
+  { name: "MySQL", logo: mysql, href: "https://www.mysql.com/" },
+  { name: "ClickHouse", logo: clickhouse, href: "https://clickhouse.com/" },
+  { name: "New Relic", logo: newrelic, href: "https://newrelic.com/" },
+  { name: "SkyCluster", logo: skycluster }, // Mantido sem link, pois não há endereço oficial pré-configurado
 ];
 
 export const segmentKeys = [
