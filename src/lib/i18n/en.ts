@@ -37,6 +37,7 @@ export const en: Dict = {
     language: "Language",
     languagePt: "Portuguese",
     languageEn: "English",
+    languageEs: "Spanish",
     logoOf: (name: string) => `${name} logo`,
   },
 
