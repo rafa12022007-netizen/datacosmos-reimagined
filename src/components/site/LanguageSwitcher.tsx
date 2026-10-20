@@ -1,4 +1,4 @@
-mport { Globe } from "lucide-react";
+import { Globe } from "lucide-react";
 import { useI18n, type Lang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
