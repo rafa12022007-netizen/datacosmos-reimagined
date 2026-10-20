@@ -10,11 +10,12 @@ const float = (delay: number) => ({
 });
 
 const pillars = [
-  { icon: Cloud, key: "cloud" },
-  { icon: Database, key: "database" },
-  { icon: Server, key: "infrastructure" },
-  { icon: ShieldCheck, key: "security" },
+  { icon: Cloud, key: "cloud", href: "#cloud-services" },
+  { icon: Database, key: "database", href: "#database-services" },
+  { icon: Server, key: "infrastructure", href: "#projetos-de-ti" },
+  { icon: ShieldCheck, key: "security", href: "#licenciamento" },
 ] as const;
+
 
 export function Hero() {
   const t = useT();
@@ -99,20 +100,21 @@ export function Hero() {
             </p>
 
             <div className="mt-4 grid grid-cols-2 gap-3">
-              {pillars.map(({ icon: Icon, key }) => (
-                <div
-                  key={key}
-                  className="flex min-w-0 items-center gap-3 rounded-2xl border border-border bg-surface/60 p-3 sm:p-4"
-                >
-                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-background text-primary">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
-                  </span>
-                  <p className="min-w-0 truncate text-sm font-semibold text-foreground">
-                    {t.hero.pillars[key]}
-                  </p>
-                </div>
-              ))}
-            </div>
+             {pillars.map(({ icon: Icon, key, href }) => (
+            <a
+             key={key}
+             href={href}
+             className="group flex min-w-0 items-center gap-3 rounded-2xl border border-border bg-surface/60 p-3 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:bg-surface active:translate-y-0 sm:p-4">
+             <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-background text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
+             <Icon className="h-5 w-5" aria-hidden="true" />
+             </span>
+              <p className="min-w-0 truncate text-sm font-semibold text-foreground transition-colors group-hover:text-primary">
+               {t.hero.pillars[key]}
+              </p>
+            </a>
+             ))}
+          </div>
+
 
             <div className="mt-5 rounded-2xl border border-border bg-background p-5">
               <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
