@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ServicePage } from "@/components/site/ServicePage";
 
-const title = "Licenças de software | Datacosmos";
+const title = "Licenciamento de Software | Datacosmos";
 const description =
-  "Apoio consultivo para adquirir a licença adequada à sua necessidade, para os produtos Oracle e Microsoft.";
+  "Estratégias de licenciamento para eficiência, conformidade e economia, com consultoria Microsoft e Oracle.";
 
 export const Route = createFileRoute("/licenciamento")({
   head: () => ({

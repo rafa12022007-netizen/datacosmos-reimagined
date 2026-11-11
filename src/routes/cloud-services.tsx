@@ -3,7 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 
 const title = "Cloud Services | Datacosmos";
 const description =
-  "Excelência em cloud de IaaS, PaaS, DBaaS, Kubernetes e migração para a nuvem, com gestão de infraestrutura robusta e monitoramento contínuo.";
+  "Gestão de Infraestrutura Cloud: soluções sob medida para maximizar a eficiência e reduzir custos.";
 
 export const Route = createFileRoute("/cloud-services")({
   head: () => ({

@@ -9,7 +9,7 @@ import { Reveal, SectionTitle } from "@/components/site/Primitives";
 
 const title = "Contato | Datacosmos";
 const description =
-  "Entre em contato com a Datacosmos para saber como podemos ajudar sua empresa a otimizar o uso da cloud e do banco de dados.";
+  "Fale com a Datacosmos sobre nossa empresa, serviços de cloud, banco de dados, projetos de TI e licenciamento de software.";
 
 export const Route = createFileRoute("/contato")({
   head: () => ({

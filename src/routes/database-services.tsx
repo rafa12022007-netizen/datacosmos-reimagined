@@ -3,7 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 
 const title = "Database Services | Datacosmos";
 const description =
-  "Suporte especializado e monitoramento contínuo em banco de dados, além de projetos customizados garantindo máxima eficiência e escalabilidade.";
+  "Potencialize seus dados com soluções avançadas e personalizadas de administração, monitoramento e migração de bancos de dados.";
 
 export const Route = createFileRoute("/database-services")({
   head: () => ({
