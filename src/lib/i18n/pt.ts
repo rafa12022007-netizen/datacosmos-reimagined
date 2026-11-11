@@ -10,7 +10,7 @@ export const pt = {
     "/cloud-services": "Cloud Services",
     "/database-services": "Database Services",
     "/projetos-de-ti": "Projetos de TI",
-    "/licenciamento": "Licenças de software",
+    "/licenciamento": "Licenciamento de Software",
     "/sobre": "Quem somos",
     "/certificacoes": "Certificações",
     "/parceiros": "Parceiros",
@@ -42,62 +42,65 @@ export const pt = {
 
   hero: {
     badge: "Cloud • Database • Infrastructure",
-    titleStart: "Transformamos sua infraestrutura tecnológica com soluções avançadas de",
-    titleHighlight: "banco de dados",
-    titleEnd: "e infraestrutura cloud",
+    titleStart: "Especialistas em Gestão de",
+    titleHighlight: "Cloud",
+    titleEnd: "e banco de dados",
     description:
-      "Conte com uma equipe de experts em Cloud e Banco de Dados para escalar, inovar e garantir a eficiência operacional do seu negócio.",
-    specialistsIn: "Especialistas em",
-    workWith: "Trabalhamos com",
+      "Impulsionamos sua liderança no mercado com soluções de cloud e banco de dados customizadas, garantindo eficiência operacional e inovação acelerada.",
+    specialistsIn: "Conheça nossas soluções",
+    workWith: "Com apoio das maiores empresas de tecnologia do mundo",
     pillars: {
-      cloud: "Cloud",
-      database: "Banco de dados",
-      infrastructure: "Infraestrutura",
-      security: "Segurança",
+      cloud: "Cloud Services",
+      database: "Database Services",
+      infrastructure: "Projetos de TI",
+      security: "Licença de Software",
     },
-    floatingOne: { label: "Ambientes críticos", value: "Monitoramento contínuo" },
-    floatingTwo: { title: "Database Services", subtitle: "Equipe de especialistas" },
+    floatingOne: { label: "Gestão de Cloud", value: "Redução de custos" },
+    floatingTwo: { title: "Database Services", subtitle: "Gestão completa do seu banco de dados" },
   },
 
   cloudSection: {
     eyebrow: "Cloud Services",
-    title: "Soluções de infraestrutura Cloud sob medida",
+    title: "Alavanque resultados com as soluções líderes de mercado em Cloud e Banco de dados",
     description:
-      "Soluções de infraestrutura cloud sob medida para escalar, inovar e garantir a eficiência operacional do seu negócio.",
-    cta: "Conheça o Cloud Services",
+      "Impulsionamos sua liderança no mercado com soluções de cloud e banco de dados customizadas, garantindo eficiência operacional e inovação acelerada.",
+    cta: "Saiba mais",
   },
 
   specialists: {
-    eyebrow: "Quem somos",
-    title: "Especialistas em infraestrutura Cloud e Banco de Dados",
+    eyebrow: "Conheça a Datacosmos",
+    title: "Sua nova parceira de tecnologia",
     description:
-      "A Datacosmos une conhecimento técnico profundo e experiência em ambientes corporativos para entregar infraestrutura confiável, segura e preparada para crescer.",
+      "Fundada em 2019, a Datacosmos é uma consultoria de tecnologia especializada em serviços de banco de dados e infraestrutura cloud, com aplicações em todo o território nacional.",
     items: {
       team: {
-        title: "Especialistas certificados",
-        text: "Equipe de experts dedicada a Cloud e Banco de Dados.",
+        title: "Nossa missão",
+        text: "Impulsionar empresas através do melhor e mais eficiente uso de dados, análises e nuvens.",
       },
       critical: {
-        title: "Ambientes críticos",
-        text: "Operação e sustentação de ambientes que não podem parar.",
+        title: "Nossa origem",
+        text: "Profissionais com mais de 25 anos de experiência em consultoria de tecnologia.",
       },
-      cloud: { title: "Cloud", text: "Infraestrutura cloud sob medida, escalável e eficiente." },
+      cloud: {
+        title: "Gestão de Infraestrutura Cloud",
+        text: "Soluções sob medida para maximizar a eficiência e reduzir custos.",
+      },
       database: {
-        title: "Banco de dados",
-        text: "Administração, performance e continuidade dos seus dados.",
+        title: "Gestão completa de banco de dados",
+        text: "Administração para uma infraestrutura segura, eficiente e alinhada ao seu negócio.",
       },
       projects: {
-        title: "Projetos personalizados",
-        text: "Projetos de TI desenhados para a realidade da sua empresa.",
+        title: "Tecnologia em valor real",
+        text: "Projetos de TI para impulsionar a inovação e otimizar operações.",
       },
     },
   },
 
   solutions: {
-    eyebrow: "Nossas soluções",
-    title: "Tecnologia de ponta a ponta para a sua operação",
+    eyebrow: "Serviços",
+    title: "Soluções em Cloud e Banco de Dados",
     description:
-      "Cloud, banco de dados, projetos de infraestrutura e licenciamento — conduzidos por uma equipe de especialistas.",
+      "Soluções customizadas para garantir eficiência operacional e inovação acelerada.",
   },
 
   services: {
@@ -105,102 +108,154 @@ export const pt = {
       category: "Cloud",
       title: "Cloud Services",
       description:
-        "Excelência em cloud de IaaS, PaaS, DBaaS, Kubernetes e migração para a nuvem, com gestão de infraestrutura robusta e monitoramento através de dashboards exclusivos.",
-      short: "Infraestrutura cloud sob medida para escalar, inovar e garantir eficiência operacional.",
-      topics: ["IaaS", "PaaS", "DBaaS", "Kubernetes", "Migração para a nuvem", "Monitoramento"],
+        "Gestão de Infraestrutura Cloud: soluções sob medida para maximizar a eficiência e reduzir custos.",
+      short: "Elevando sua infraestrutura para Cloud com excelência e inovação.",
+      topics: ["IaaS", "PaaS", "DBaaS", "Kubernetes", "Migração para Cloud", "Monitoramento"],
       intro:
-        "Nossos especialistas em Cloud garantem uma gestão de infraestrutura robusta, com monitoramento através de dashboards exclusivos para otimizar sua operação — em AWS, Oracle Cloud, Google Cloud e Microsoft Azure.",
+        "Na Datacosmos, entendemos que a nuvem é mais do que uma tecnologia — é uma revolução. Com nossos serviços e soluções em cloud, você consegue transformar, inovar e escalar seu negócio.",
       highlights: [
         {
-          title: "Infraestrutura sob medida",
-          text: "Arquiteturas de IaaS, PaaS e DBaaS desenhadas para a realidade e o orçamento do seu negócio.",
+          title: "Gestão Completa de Infraestrutura",
+          text: "Deixe a gestão contínua da sua infraestrutura cloud conosco. Garantimos performance, segurança e otimização de custos 24/7 para IaaS, PaaS e DBaaS.",
         },
         {
-          title: "Migração para a nuvem",
-          text: "Planejamento e execução de migrações com foco em continuidade, segurança e performance.",
+          title: "Monitoramento com Dashboard Exclusivo",
+          text: "Acesse informações em tempo real com nosso dashboard exclusivo. Monitore performance, utilização de recursos e segurança da sua infraestrutura para decisões embasadas.",
         },
         {
-          title: "Monitoramento contínuo",
-          text: "Dashboards exclusivos e acompanhamento do ambiente para antecipar problemas antes do impacto.",
+          title: "Suporte e Manutenção",
+          text: "Nosso suporte proativo e a manutenção preventiva garantem máxima disponibilidade e performance dos seus serviços cloud, ajudando a resolver problemas antes que afetem seu negócio.",
+        },
+        {
+          title: "Migração para Cloud",
+          text: "Simplifique sua migração para a nuvem. Nossa abordagem personalizada garante uma transição suave e eficiente, da avaliação inicial à execução.",
+        },
+        {
+          title: "Soluções Kubernetes",
+          text: "Desbloqueie o potencial da orquestração de contêineres. Nossas soluções Kubernetes facilitam a implantação, o dimensionamento e a gestão de aplicações, promovendo agilidade e inovação.",
+        },
+        {
+          title: "Consultoria em Estratégia Cloud",
+          text: "Defina a estratégia cloud ideal para seu negócio. Oferecemos consultoria especializada para identificar as melhores práticas e arquiteturas para alcançar seus objetivos.",
         },
       ],
     },
     "database-services": {
       category: "Banco de Dados",
       title: "Database Services",
-      description:
-        "Suporte especializado e monitoramento contínuo em banco de dados, além de projetos customizados garantindo máxima eficiência e escalabilidade.",
-      short: "Sustentação, performance e continuidade dos seus bancos de dados.",
+      description: "Gestão completa na administração do seu banco de dados.",
+      short: "Potencialize seus dados com soluções avançadas e personalizadas.",
       topics: ["Oracle", "SQL Server", "MySQL", "PostgreSQL", "ClickHouse", "MongoDB"],
       intro:
-        "Administração, sustentação e otimização de bancos de dados em ambientes críticos — Oracle, SQL Server, MySQL, PostgreSQL e ClickHouse — conduzidas por uma equipe de especialistas.",
+        "Na Datacosmos, reconhecemos o valor crítico dos dados na era digital. Nossos serviços de banco de dados são projetados para garantir que sua infraestrutura de dados seja segura, eficiente e perfeitamente alinhada com as necessidades do seu negócio, da otimização de desempenho à garantia de alta disponibilidade.",
       highlights: [
         {
-          title: "Sustentação especializada",
-          text: "Time de DBAs acompanhando o dia a dia da operação e atuando também em situações de alta complexidade.",
+          title: "Monitoramento e Suporte Contínuo de Banco de Dados",
+          text: "Monitoramento proativo e suporte dedicado para assegurar operações ininterruptas e otimizar o desempenho do seu banco de dados.",
         },
         {
-          title: "Performance e tuning",
-          text: "Análise minuciosa do ambiente para elevar performance e disponibilidade nos momentos mais críticos.",
+          title: "Estratégias de Otimização de Banco de Dados",
+          text: "Serviços especializados para aumentar a eficiência operacional, reduzir custos e melhorar a resposta do banco de dados.",
         },
         {
-          title: "Projetos customizados",
-          text: "Upgrades, migrações e projetos de banco de dados desenhados para a necessidade de cada cliente.",
+          title: "Consultoria e Gestão de Banco de Dados",
+          text: "Consultoria estratégica para alavancar tecnologias de banco de dados, adequando-as às necessidades e objetivos específicos do seu negócio.",
+        },
+        {
+          title: "Desenvolvimento e Implementação de Projetos de Banco de Dados",
+          text: "Criação de soluções de banco de dados personalizadas, desde a concepção até a implementação, para atender demandas específicas.",
+        },
+        {
+          title: "Escalabilidade de Banco de Dados para Alto Volume de Dados",
+          text: "Estratégias robustas para proteger seus dados contra qualquer eventualidade, assegurando continuidade dos negócios e minimizando riscos.",
+        },
+        {
+          title: "Migração de Banco de Dados",
+          text: "Assistência especializada na migração de bancos de dados, garantindo transições suaves, seguras e sem perda de dados.",
         },
       ],
     },
     "projetos-de-ti": {
       category: "Infraestrutura",
       title: "Projetos de TI",
-      description:
-        "Projetos inovadores de cloud e banco de dados para impulsionar a performance e a segurança do seu negócio.",
-      short: "Projetos de cloud e banco de dados planejados e executados de ponta a ponta.",
+      description: "Os mais completos e complexos projetos de cloud e banco de dados.",
+      short: "Transformando tecnologia em valor real para seu negócio.",
       topics: [
-        "Arquitetura de infraestrutura",
-        "Alta disponibilidade",
-        "Migrações",
-        "Segurança",
-        "Performance",
-        "Oracle Database Appliance",
+        "Diagnóstico de Banco de Dados",
+        "Diagnóstico de Infraestrutura Cloud",
+        "Revisão de Ambientes de TI",
+        "Oracle Golden Gate",
+        "Oracle SOA Suite",
+        "DevOps e SRE",
       ],
       intro:
-        "Analisamos, projetamos e implementamos soluções personalizadas e complexas de infraestrutura, cloud e banco de dados — do desenho da arquitetura à entrega do ambiente em produção.",
+        "Na Datacosmos, acreditamos que os projetos de TI devem impulsionar a inovação e otimizar operações, transformando a tecnologia em valor real para o seu negócio. Nossa abordagem abrangente, desde diagnósticos precisos até a implementação de soluções avançadas, garante que sua infraestrutura e aplicações estejam alinhadas com os objetivos estratégicos do seu negócio.",
       highlights: [
         {
-          title: "Do diagnóstico à entrega",
-          text: "Levantamento do cenário atual, desenho da solução e execução acompanhada de ponta a ponta.",
+          title: "Diagnóstico de Banco de Dados",
+          text: "Avaliações profundas para otimizar seus bancos de dados, assegurando eficiência, segurança e performance melhorada.",
         },
         {
-          title: "Ambientes críticos",
-          text: "Projetos de alta disponibilidade e segurança para operações que não podem parar.",
+          title: "Diagnóstico de Infraestrutura Cloud",
+          text: "Análises completas da sua infraestrutura cloud para promover melhorias significativas em escalabilidade, segurança e eficiência de custos.",
         },
         {
-          title: "Oracle Database Appliance",
-          text: "Apoio na escolha e no dimensionamento do ODA ideal para a necessidade do seu negócio.",
+          title: "Revisão de Ambientes de TI",
+          text: "Revisão abrangente dos seus ambientes de TI para identificar vulnerabilidades, ineficiências e oportunidades de otimização, garantindo uma infraestrutura ágil e resiliente.",
+        },
+        {
+          title: "Oracle Golden Gate",
+          text: "Implementação de soluções de replicação de dados em tempo real, facilitando a integração e sincronização de dados de maneira eficiente e segura.",
+        },
+        {
+          title: "Oracle SOA Suite",
+          text: "Utilização do Oracle SOA Suite para integrar aplicações e serviços de forma ágil, promovendo uma arquitetura de TI flexível e eficaz.",
+        },
+        {
+          title: "DevOps e SRE",
+          text: "Aceleramos a entrega de software com a integração de DevOps e SRE, melhorando a colaboração, automação e resiliência. Nossas estratégias garantem desenvolvimento ágil e operações confiáveis.",
         },
       ],
     },
     licenciamento: {
       category: "Licenciamento",
-      title: "Licença de banco de dados",
-      description:
-        "O apoio consultivo que você precisa para adquirir a licença adequada à sua necessidade, para os produtos Oracle e Microsoft.",
-      short: "Apoio consultivo para adquirir a licença adequada à sua necessidade.",
-      topics: ["Oracle", "Microsoft", "Análise de conformidade", "Licenciamento em nuvem"],
+      title: "Licenciamento de Software",
+      description: "Estratégias inteligentes para otimizar investimentos e conformidade.",
+      short: "Estratégias de licenciamento para eficiência, conformidade e economia.",
+      topics: [
+        "Consultoria de Licenciamento",
+        "Gestão de Portfólio de Licenças",
+        "Auditoria de Conformidade",
+        "Ambientes Virtuais",
+        "Bancos de Dados",
+        "Software como Serviço (SaaS)",
+      ],
       intro:
-        "Licenciamento de banco de dados e software com apoio consultivo: entendemos o seu cenário e indicamos o modelo adequado à necessidade real da sua empresa, para produtos Oracle e Microsoft.",
+        "A Datacosmos é especialista em estratégias de licenciamento de software que garantem a conformidade, otimizam custos e apoiam o crescimento e a transformação digital do seu negócio. Oferecemos gerenciamento e consultoria de licenças para uma gama completa de produtos de software.",
       highlights: [
         {
-          title: "Apoio consultivo",
-          text: "Analisamos o uso atual e orientamos a decisão antes da compra, sem licenças desnecessárias.",
+          title: "Consultoria de Licenciamento",
+          text: "Soluções de licenciamento Microsoft e Oracle, adequadas às suas necessidades empresariais e requisitos de conformidade.",
         },
         {
-          title: "Oracle e Microsoft",
-          text: "Experiência prática com os modelos de licenciamento dos dois principais fabricantes.",
+          title: "Gestão de Portfólio de Licenças",
+          text: "Gerenciamento completo do seu portfólio de licenças para maximizar o valor dos seus investimentos em software e evitar gastos desnecessários.",
         },
         {
-          title: "Licenciamento em nuvem",
-          text: "Orientação sobre como as licenças se comportam em ambientes cloud e híbridos.",
+          title: "Auditoria de Conformidade",
+          text: "Serviços de auditoria para avaliar e garantir a conformidade de suas licenças de software com os termos e condições dos fornecedores, minimizando riscos legais.",
+        },
+        {
+          title: "Licenciamento para Ambientes Virtuais",
+          text: "Estratégias de licenciamento específicas para ambientes virtuais e em nuvem, assegurando que você aproveite ao máximo as possibilidades de escalabilidade e flexibilidade.",
+        },
+        {
+          title: "Otimização de Licenças para Banco de Dados",
+          text: "Soluções de licenciamento para otimizar o uso e o custo de licenças de banco de dados, incluindo Microsoft SQL Server, Oracle Database e outros.",
+        },
+        {
+          title: "Software como Serviço (SaaS)",
+          text: "Gerenciamento e consultoria de licenças SaaS para garantir que você aproveite a flexibilidade e a eficiência de custos dos serviços baseados na nuvem.",
         },
       ],
     },
@@ -208,8 +263,8 @@ export const pt = {
 
   servicePage: {
     whatWeCover: "O que atendemos",
-    howWeWorkEyebrow: "Como trabalhamos",
-    howWeWorkTitle: "O que você recebe com a Datacosmos",
+    howWeWorkEyebrow: "Serviços e soluções",
+    howWeWorkTitle: "Como podemos ajudar sua empresa",
     othersEyebrow: "Outras soluções",
     othersTitle: "Conheça também",
   },
@@ -279,14 +334,13 @@ export const pt = {
   },
 
   cta: {
-    title: "Sua infraestrutura está preparada para o próximo nível?",
-    description:
-      "Converse com nossos especialistas e descubra a melhor solução de Cloud e Banco de Dados para sua empresa.",
+    title: "Está pronto para se tornar um cliente DATACOSMOS?",
+    description: "Entre em contato e entenda como podemos ajudar!",
   },
 
   footer: {
     tagline:
-      "Consultoria de tecnologia especializada em serviços de banco de dados e infraestrutura cloud.",
+      "Impulsionamos empresas através do melhor e mais eficiente uso de dados, análises e nuvens.",
     company: "Empresa",
     solutions: "Soluções",
     contact: "Contato",
@@ -315,21 +369,20 @@ export const pt = {
   pages: {
     solucoes: {
       eyebrow: "Nossas soluções",
-      title: "Conheça nossas soluções",
+      title: "Especialistas em Gestão de Cloud e banco de dados",
       description:
-        "Cloud, banco de dados, projetos de infraestrutura e licenciamento — conduzidos por uma equipe de especialistas em ambientes corporativos críticos.",
+        "Impulsionamos sua liderança no mercado com soluções de cloud e banco de dados customizadas, garantindo eficiência operacional e inovação acelerada.",
     },
     sobre: {
       eyebrow: "Quem somos",
       title: "Conheça a Datacosmos",
       description:
-        "A Datacosmos tem a missão de impulsionar empresas através do melhor e mais eficiente uso de dados, análises e nuvem.",
-      heading:
-        "Transforme seu negócio e alavanque os resultados com as melhores soluções do mercado",
+        "A Datacosmos tem a missão de impulsionar empresas através do melhor e mais eficiente uso de dados, análises e nuvens.",
+      heading: "Nossa origem",
       paragraphOne:
-        "Fundada em 2019, a Datacosmos é uma consultoria de tecnologia especializada em serviços de banco de dados e infraestrutura cloud, formada por profissionais com mais de 25 anos de experiência em consultoria de tecnologia, com aplicações em todo o território nacional.",
+        "Fundada em 2019, a Datacosmos é uma consultoria de tecnologia especializada em serviços de banco de dados e infraestrutura cloud, formada por profissionais com mais de 25 anos de experiência em consultoria de tecnologia, com centenas de cases de sucesso, aplicações em todo o território nacional e reconhecimento comprovado.",
       paragraphTwo:
-        "Ajudamos organizações a se transformar usando dados, análises e, claro, a nuvem. Analisamos, projetamos e implementamos soluções personalizadas e complexas. Aqui seu negócio estará seguro e com performance.",
+        "Impulsionamos sua liderança no mercado com soluções de cloud e banco de dados customizadas, garantindo eficiência operacional e inovação acelerada.",
       testimonialsEyebrow: "Quem recomenda",
       testimonialsTitle: "O que dizem nossos clientes",
       testimonials: {
@@ -364,9 +417,9 @@ export const pt = {
     },
     contato: {
       eyebrow: "Contato",
-      title: "Você tem o problema, a gente tem a solução",
+      title: "Entre em contato",
       description:
-        "Entre em contato para explicarmos melhor como podemos ajudar sua empresa a otimizar o uso da cloud e trazer ainda mais resultados.",
+        "Fale conosco sobre qualquer assunto relacionado à nossa empresa ou serviços. Faremos o possível para responder o mais rápido possível.",
       formTitle: "Fale com um especialista",
       formSubtitle: "Preencha os dados e um dos nossos consultores entrará em contato.",
       name: "Nome",

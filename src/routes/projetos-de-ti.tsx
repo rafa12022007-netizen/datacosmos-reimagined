@@ -3,7 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 
 const title = "Projetos de TI | Datacosmos";
 const description =
-  "Projetos inovadores de cloud e banco de dados para impulsionar a performance e a segurança do seu negócio.";
+  "Transformamos tecnologia em valor real para seu negócio com diagnósticos, projetos de cloud, banco de dados, DevOps e SRE.";
 
 export const Route = createFileRoute("/projetos-de-ti")({
   head: () => ({
