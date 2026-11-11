@@ -11,7 +11,7 @@ export const en: Dict = {
     "/cloud-services": "Cloud Services",
     "/database-services": "Database Services",
     "/projetos-de-ti": "IT Projects",
-    "/licenciamento": "Software licensing",
+    "/licenciamento": "Software Licensing",
     "/sobre": "About us",
     "/certificacoes": "Certifications",
     "/parceiros": "Partners",
@@ -43,62 +43,64 @@ export const en: Dict = {
 
   hero: {
     badge: "Cloud • Database • Infrastructure",
-    titleStart: "We transform your technology infrastructure with advanced",
-    titleHighlight: "database",
-    titleEnd: "and cloud infrastructure solutions",
+    titleStart: "Specialists in",
+    titleHighlight: "Cloud",
+    titleEnd: "and Database Management",
     description:
-      "Count on a team of Cloud and Database experts to scale, innovate and ensure the operational efficiency of your business.",
-    specialistsIn: "Specialists in",
-    workWith: "We work with",
+      "We drive your market leadership with customized cloud and database solutions, ensuring operational efficiency and accelerated innovation.",
+    specialistsIn: "Explore our solutions",
+    workWith: "Supported by the world's largest technology companies",
     pillars: {
-      cloud: "Cloud",
-      database: "Database",
-      infrastructure: "Infrastructure",
-      security: "Security",
+      cloud: "Cloud Services",
+      database: "Database Services",
+      infrastructure: "IT Projects",
+      security: "Software Licensing",
     },
-    floatingOne: { label: "Critical environments", value: "Continuous monitoring" },
-    floatingTwo: { title: "Database Services", subtitle: "Team of specialists" },
+    floatingOne: { label: "Cloud Management", value: "Efficiency and cost reduction" },
+    floatingTwo: { title: "Database Services", subtitle: "Complete management of your database" },
   },
 
   cloudSection: {
     eyebrow: "Cloud Services",
-    title: "Tailor-made cloud infrastructure solutions",
+    title: "Boost results with market-leading Cloud and Database solutions",
     description:
-      "Cloud infrastructure solutions tailored to scale, innovate and ensure the operational efficiency of your business.",
-    cta: "Explore Cloud Services",
+      "We drive your market leadership with customized cloud and database solutions, ensuring operational efficiency and accelerated innovation.",
+    cta: "Learn more",
   },
 
   specialists: {
-    eyebrow: "About us",
-    title: "Specialists in Cloud infrastructure and Databases",
+    eyebrow: "Get to know Datacosmos",
+    title: "Your new technology partner",
     description:
-      "Datacosmos combines deep technical knowledge with experience in corporate environments to deliver reliable, secure infrastructure that is ready to grow.",
+      "Founded in 2019, Datacosmos is a technology consultancy specialized in database services and cloud infrastructure, with projects throughout Brazil.",
     items: {
       team: {
-        title: "Certified specialists",
-        text: "A team of experts dedicated to Cloud and Databases.",
+        title: "Our mission",
+        text: "To drive companies through the best and most efficient use of data, analytics and clouds.",
       },
       critical: {
-        title: "Critical environments",
-        text: "Operation and support for environments that cannot stop.",
+        title: "Our origin",
+        text: "Professionals with more than 25 years of experience in technology consulting.",
       },
-      cloud: { title: "Cloud", text: "Tailor-made cloud infrastructure, scalable and efficient." },
+      cloud: {
+        title: "Cloud Infrastructure Management",
+        text: "Tailor-made solutions to maximize efficiency and reduce costs.",
+      },
       database: {
-        title: "Database",
-        text: "Administration, performance and continuity for your data.",
+        title: "Complete database management",
+        text: "Administration for a secure, efficient infrastructure aligned with your business.",
       },
       projects: {
-        title: "Custom projects",
-        text: "IT projects designed for your company's reality.",
+        title: "Technology into real value",
+        text: "IT projects to drive innovation and optimize operations.",
       },
     },
   },
 
   solutions: {
-    eyebrow: "Our solutions",
-    title: "End-to-end technology for your operation",
-    description:
-      "Cloud, databases, infrastructure projects and licensing — led by a team of specialists.",
+    eyebrow: "Services",
+    title: "Cloud and Database solutions",
+    description: "Customized solutions for operational efficiency and accelerated innovation.",
   },
 
   services: {
@@ -106,102 +108,154 @@ export const en: Dict = {
       category: "Cloud",
       title: "Cloud Services",
       description:
-        "Cloud excellence in IaaS, PaaS, DBaaS, Kubernetes and cloud migration, with robust infrastructure management and monitoring through exclusive dashboards.",
-      short: "Tailor-made cloud infrastructure to scale, innovate and ensure operational efficiency.",
+        "Cloud Infrastructure Management: tailor-made solutions to maximize efficiency and reduce costs.",
+      short: "Elevating your infrastructure to the Cloud with excellence and innovation.",
       topics: ["IaaS", "PaaS", "DBaaS", "Kubernetes", "Cloud migration", "Monitoring"],
       intro:
-        "Our Cloud specialists ensure robust infrastructure management, with monitoring through exclusive dashboards to optimise your operation — on AWS, Oracle Cloud, Google Cloud and Microsoft Azure.",
+        "At Datacosmos, we understand that the cloud is more than a technology — it is a revolution. With our cloud services and solutions, you can transform, innovate and scale your business.",
       highlights: [
         {
-          title: "Tailor-made infrastructure",
-          text: "IaaS, PaaS and DBaaS architectures designed for your business reality and budget.",
+          title: "Complete Infrastructure Management",
+          text: "Leave the ongoing management of your cloud infrastructure to us. We ensure performance, security, and cost optimization 24/7 for IaaS, PaaS, and DBaaS.",
         },
         {
-          title: "Cloud migration",
-          text: "Migration planning and execution focused on continuity, security and performance.",
+          title: "Monitoring with Exclusive Dashboard",
+          text: "Access real-time insights with our exclusive dashboard. Monitor performance, resource utilization, and security of your infrastructure for informed decisions.",
         },
         {
-          title: "Continuous monitoring",
-          text: "Exclusive dashboards and environment tracking to anticipate issues before they cause impact.",
+          title: "Support and Maintenance",
+          text: "Our proactive support and preventive maintenance ensure maximum availability and performance of your cloud services, helping to resolve issues before they impact your business.",
+        },
+        {
+          title: "Moving to Cloud",
+          text: "Simplify your migration to the cloud. Our personalized approach ensures a smooth and efficient transition, covering everything from initial assessment to execution.",
+        },
+        {
+          title: "Kubernetes Solutions",
+          text: "Unlock the potential of container orchestration. Our Kubernetes solutions facilitate the deployment, scaling, and management of applications, promoting agility and innovation.",
+        },
+        {
+          title: "Cloud Strategy Consulting",
+          text: "Define the ideal cloud strategy for your business. We offer specialized consulting to identify the best practices and architectures to achieve your cloud goals.",
         },
       ],
     },
     "database-services": {
       category: "Database",
       title: "Database Services",
-      description:
-        "Specialised support and continuous database monitoring, plus custom projects that ensure maximum efficiency and scalability.",
-      short: "Support, performance and continuity for your databases.",
+      description: "Complete management of your database administration.",
+      short: "Empower your data with advanced, customized solutions.",
       topics: ["Oracle", "SQL Server", "MySQL", "PostgreSQL", "ClickHouse", "MongoDB"],
       intro:
-        "Administration, support and optimisation of databases in critical environments — Oracle, SQL Server, MySQL, PostgreSQL and ClickHouse — led by a team of specialists.",
+        "At Datacosmos, we recognize the critical value of data in the digital age. Our database services are designed to ensure that your data infrastructure is secure, efficient and perfectly aligned with your business needs, from performance optimization to high availability.",
       highlights: [
         {
-          title: "Specialised support",
-          text: "A DBA team following the daily operation and also acting in highly complex situations.",
+          title: "Continuous Database Monitoring and Support",
+          text: "Proactive monitoring and dedicated support to ensure uninterrupted operations and optimize your database performance.",
         },
         {
-          title: "Performance and tuning",
-          text: "Thorough environment analysis to raise performance and availability at the most critical moments.",
+          title: "Database Optimization Strategies",
+          text: "Specialized services to increase operational efficiency, reduce costs and improve database response.",
         },
         {
-          title: "Custom projects",
-          text: "Upgrades, migrations and database projects designed for each client's needs.",
+          title: "Database Consulting and Management",
+          text: "Strategic consulting to leverage database technologies, adapting them to your company's specific needs and objectives.",
+        },
+        {
+          title: "Database Project Development and Implementation",
+          text: "Creation of customized database solutions, from conception to implementation, to meet specific demands.",
+        },
+        {
+          title: "Database Scalability for High Data Volumes",
+          text: "Robust strategies to protect your data against any eventuality, ensuring business continuity and minimizing risks.",
+        },
+        {
+          title: "Database Migration",
+          text: "Specialized assistance in database migration, ensuring smooth, secure transitions without data loss.",
         },
       ],
     },
     "projetos-de-ti": {
       category: "Infrastructure",
       title: "IT Projects",
-      description:
-        "Innovative cloud and database projects to boost the performance and security of your business.",
-      short: "Cloud and database projects planned and executed end to end.",
+      description: "The most complete and complex cloud and database projects.",
+      short: "Transforming technology into real value for your business.",
       topics: [
-        "Infrastructure architecture",
-        "High availability",
-        "Migrations",
-        "Security",
-        "Performance",
-        "Oracle Database Appliance",
+        "Database Assessment",
+        "Cloud Infrastructure Assessment",
+        "IT Environment Review",
+        "Oracle Golden Gate",
+        "Oracle SOA Suite",
+        "DevOps and SRE",
       ],
       intro:
-        "We analyse, design and implement custom, complex infrastructure, cloud and database solutions — from architecture design to delivering the environment in production.",
+        "At Datacosmos, we believe IT projects should drive innovation and optimize operations, transforming technology into real value for your business. Our comprehensive approach, from accurate assessments to the implementation of advanced solutions, ensures that your infrastructure and applications are aligned with your strategic business objectives.",
       highlights: [
         {
-          title: "From diagnosis to delivery",
-          text: "Assessment of the current scenario, solution design and execution followed end to end.",
+          title: "Database Assessment",
+          text: "In-depth assessments to optimize your databases, ensuring efficiency, security and improved performance.",
         },
         {
-          title: "Critical environments",
-          text: "High availability and security projects for operations that cannot stop.",
+          title: "Cloud Infrastructure Assessment",
+          text: "Complete analyses of your cloud infrastructure to promote significant improvements in scalability, security and cost efficiency.",
         },
         {
-          title: "Oracle Database Appliance",
-          text: "Support in choosing and sizing the ideal ODA for your business needs.",
+          title: "IT Environment Review",
+          text: "Comprehensive review of your IT environments to identify vulnerabilities, inefficiencies and optimization opportunities, ensuring an agile and resilient infrastructure.",
+        },
+        {
+          title: "Oracle Golden Gate",
+          text: "Implementation of real-time data replication solutions, facilitating efficient and secure data integration and synchronization.",
+        },
+        {
+          title: "Oracle SOA Suite",
+          text: "Use of Oracle SOA Suite to integrate applications and services agilely, promoting a flexible and effective IT architecture.",
+        },
+        {
+          title: "DevOps and SRE",
+          text: "We accelerate software delivery by integrating DevOps and SRE, improving collaboration, automation and resilience. Our strategies ensure agile development and reliable operations.",
         },
       ],
     },
     licenciamento: {
       category: "Licensing",
-      title: "Database licensing",
-      description:
-        "The consultative support you need to acquire the right licence for your needs, for Oracle and Microsoft products.",
-      short: "Consultative support to acquire the licence that fits your needs.",
-      topics: ["Oracle", "Microsoft", "Compliance analysis", "Cloud licensing"],
+      title: "Software Licensing",
+      description: "Intelligent strategies to optimize investments and compliance.",
+      short: "Licensing strategies for efficiency, compliance and savings.",
+      topics: [
+        "Licensing Consulting",
+        "License Portfolio Management",
+        "Compliance Audit",
+        "Virtual Environments",
+        "Databases",
+        "Software as a Service (SaaS)",
+      ],
       intro:
-        "Database and software licensing with consultative support: we understand your scenario and recommend the model that fits your company's real needs, for Oracle and Microsoft products.",
+        "Datacosmos specializes in software licensing strategies that ensure compliance, optimize costs and support your business growth and digital transformation. We offer license management and consulting for a complete range of software products.",
       highlights: [
         {
-          title: "Consultative support",
-          text: "We analyse current usage and guide the decision before purchase, with no unnecessary licences.",
+          title: "Licensing Consulting",
+          text: "Microsoft and Oracle licensing solutions tailored to your business needs and compliance requirements.",
         },
         {
-          title: "Oracle and Microsoft",
-          text: "Hands-on experience with the licensing models of both leading vendors.",
+          title: "License Portfolio Management",
+          text: "Complete management of your license portfolio to maximize the value of your software investments and avoid unnecessary expenses.",
         },
         {
-          title: "Cloud licensing",
-          text: "Guidance on how licences behave in cloud and hybrid environments.",
+          title: "Compliance Audit",
+          text: "Audit services to assess and ensure the compliance of your software licenses with vendor terms and conditions, minimizing legal risks.",
+        },
+        {
+          title: "Licensing for Virtual Environments",
+          text: "Specific licensing strategies for virtual and cloud environments, ensuring you make the most of scalability and flexibility.",
+        },
+        {
+          title: "Database License Optimization",
+          text: "Licensing solutions to optimize the use and cost of database licenses, including Microsoft SQL Server, Oracle Database and others.",
+        },
+        {
+          title: "Software as a Service (SaaS)",
+          text: "SaaS license management and consulting to ensure you take advantage of the flexibility and cost efficiency of cloud-based services.",
         },
       ],
     },
@@ -209,8 +263,8 @@ export const en: Dict = {
 
   servicePage: {
     whatWeCover: "What we cover",
-    howWeWorkEyebrow: "How we work",
-    howWeWorkTitle: "What you get with Datacosmos",
+    howWeWorkEyebrow: "Services and solutions",
+    howWeWorkTitle: "How we can help your company",
     othersEyebrow: "Other solutions",
     othersTitle: "Explore as well",
   },
@@ -280,14 +334,12 @@ export const en: Dict = {
   },
 
   cta: {
-    title: "Is your infrastructure ready for the next level?",
-    description:
-      "Talk to our specialists and discover the best Cloud and Database solution for your company.",
+    title: "Are you ready to become a DATACOSMOS client?",
+    description: "Get in touch and find out how we can help!",
   },
 
   footer: {
-    tagline:
-      "Technology consultancy specialised in database services and cloud infrastructure.",
+    tagline: "We drive companies through the best and most efficient use of data, analytics and clouds.",
     company: "Company",
     solutions: "Solutions",
     contact: "Contact",
@@ -316,20 +368,20 @@ export const en: Dict = {
   pages: {
     solucoes: {
       eyebrow: "Our solutions",
-      title: "Explore our solutions",
+      title: "Specialists in Cloud and Database Management",
       description:
-        "Cloud, databases, infrastructure projects and licensing — led by a team of specialists in critical corporate environments.",
+        "We drive your market leadership with customized cloud and database solutions, ensuring operational efficiency and accelerated innovation.",
     },
     sobre: {
       eyebrow: "About us",
       title: "Get to know Datacosmos",
       description:
-        "Datacosmos has the mission of driving companies through the best and most efficient use of data, analytics and the cloud.",
-      heading: "Transform your business and boost results with the best solutions on the market",
+        "Datacosmos has the mission of driving companies through the best and most efficient use of data, analytics and clouds.",
+      heading: "Our origin",
       paragraphOne:
-        "Founded in 2019, Datacosmos is a technology consultancy specialised in database services and cloud infrastructure, formed by professionals with more than 25 years of experience in technology consulting, with projects across Brazil.",
+        "Founded in 2019, Datacosmos is a technology consultancy specialized in database services and cloud infrastructure, formed by professionals with more than 25 years of experience in technology consulting, with hundreds of successful cases, projects throughout Brazil and proven recognition.",
       paragraphTwo:
-        "We help organisations transform using data, analytics and, of course, the cloud. We analyse, design and implement custom, complex solutions. Here your business will be secure and performant.",
+        "We drive your market leadership with customized cloud and database solutions, ensuring operational efficiency and accelerated innovation.",
       testimonialsEyebrow: "Who recommends us",
       testimonialsTitle: "What our clients say",
       testimonials: {
@@ -364,9 +416,9 @@ export const en: Dict = {
     },
     contato: {
       eyebrow: "Contact",
-      title: "You have the problem, we have the solution",
+      title: "Contact us",
       description:
-        "Get in touch so we can explain how we can help your company optimise cloud usage and bring even more results.",
+        "Contact us about anything related to our company or services. We'll do our best to get back to you as soon as possible.",
       formTitle: "Talk to a specialist",
       formSubtitle: "Fill in your details and one of our consultants will get in touch.",
       name: "Name",
