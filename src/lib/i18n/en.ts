@@ -56,7 +56,7 @@ export const en: Dict = {
       infrastructure: "IT Projects",
       security: "Software Licensing",
     },
-    floatingOne: { label: "Cloud Management", value: "Efficiency and cost reduction" },
+    floatingOne: { label: "Cloud Management", value: "Cost reduction" },
     floatingTwo: { title: "Database Services", subtitle: "Complete management of your database" },
   },
 

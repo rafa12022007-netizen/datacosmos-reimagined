@@ -55,7 +55,7 @@ export const pt = {
       infrastructure: "Projetos de TI",
       security: "Licença de Software",
     },
-    floatingOne: { label: "Gestão de Cloud", value: "Eficiência e redução de custos" },
+    floatingOne: { label: "Gestão de Cloud", value: "Redução de custos" },
     floatingTwo: { title: "Database Services", subtitle: "Gestão completa do seu banco de dados" },
   },
 

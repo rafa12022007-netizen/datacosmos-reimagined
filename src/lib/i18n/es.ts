@@ -56,7 +56,7 @@ export const es: Dict = {
       infrastructure: "Proyectos de TI",
       security: "Licenciamiento de Software",
     },
-    floatingOne: { label: "Gestión de Cloud", value: "Eficiencia y reducción de costos" },
+    floatingOne: { label: "Gestión de Cloud", value: "Reducción de costos" },
     floatingTwo: { title: "Database Services", subtitle: "Gestión completa de su base de datos" },
   },
 
