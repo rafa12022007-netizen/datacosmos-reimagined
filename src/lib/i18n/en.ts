@@ -15,7 +15,7 @@ export const en: Dict = {
     "/sobre": "About us",
     "/certificacoes": "Certifications",
     "/parceiros": "Partners",
-    "/blog": "News",
+    "/blog": "Blog",
     "/contato": "Contact",
   },
 
@@ -76,7 +76,7 @@ export const en: Dict = {
     items: {
       team: {
         title: "Our mission",
-        text: "To empower companies through the best and most efficient use of data, analytics and cloud technologies.",
+        text: "To drive companies through the best and most efficient use of data, analytics and clouds.",
       },
       critical: {
         title: "Our origin",
@@ -91,7 +91,7 @@ export const en: Dict = {
         text: "Administration for a secure, efficient infrastructure aligned with your business.",
       },
       projects: {
-        title: "Turning technology into real value",
+        title: "Technology into real value",
         text: "IT projects to drive innovation and optimize operations.",
       },
     },
@@ -143,7 +143,7 @@ export const en: Dict = {
     "database-services": {
       category: "Database",
       title: "Database Services",
-      description: "Comprehensive database administration and management.",
+      description: "Complete management of your database administration.",
       short: "Empower your data with advanced, customized solutions.",
       topics: ["Oracle", "SQL Server", "MySQL", "PostgreSQL", "ClickHouse", "MongoDB"],
       intro:
@@ -209,7 +209,7 @@ export const en: Dict = {
         },
         {
           title: "Oracle SOA Suite",
-          text: "Use of Oracle SOA Suite to integrate applications and services with agility, promoting a flexible and effective IT architecture.",
+          text: "Use of Oracle SOA Suite to integrate applications and services agilely, promoting a flexible and effective IT architecture.",
         },
         {
           title: "DevOps and SRE",
@@ -220,7 +220,7 @@ export const en: Dict = {
     licenciamento: {
       category: "Licensing",
       title: "Software Licensing",
-      description: "Smart strategies to optimize investments and ensure compliance.",
+      description: "Intelligent strategies to optimize investments and compliance.",
       short: "Licensing strategies for efficiency, compliance and savings.",
       topics: [
         "Licensing Consulting",
@@ -266,7 +266,7 @@ export const en: Dict = {
     howWeWorkEyebrow: "Services and solutions",
     howWeWorkTitle: "How we can help your company",
     othersEyebrow: "Other solutions",
-    othersTitle: "Explore other solutions",
+    othersTitle: "Explore as well",
   },
 
   partners: {
@@ -277,9 +277,9 @@ export const en: Dict = {
   },
 
   blog: {
-    eyebrow: "Tips, news and in-depth resources",
-    title: "News and technical insights",
-    cta: "Explore our news",
+    eyebrow: "Tips, news and rich materials",
+    title: "Technical content from our blog",
+    cta: "Visit our blog",
     readArticleOf: (title: string) => `Read article: ${title}`,
     posts: {
       clickhousePipeline: {
@@ -339,7 +339,7 @@ export const en: Dict = {
   },
 
   footer: {
-    tagline: "We empower companies through the best and most efficient use of data, analytics and cloud technologies.",
+    tagline: "We drive companies through the best and most efficient use of data, analytics and clouds.",
     company: "Company",
     solutions: "Solutions",
     contact: "Contact",
@@ -376,7 +376,7 @@ export const en: Dict = {
       eyebrow: "About us",
       title: "Get to know Datacosmos",
       description:
-        "Datacosmos's mission is to empower companies through the best and most efficient use of data, analytics and cloud technologies.",
+        "Datacosmos has the mission of driving companies through the best and most efficient use of data, analytics and clouds.",
       heading: "Our origin",
       paragraphOne:
         "Founded in 2019, Datacosmos is a technology consultancy specialized in database services and cloud infrastructure, formed by professionals with more than 25 years of experience in technology consulting, with hundreds of successful cases, projects throughout Brazil and proven recognition.",
@@ -409,10 +409,10 @@ export const en: Dict = {
         "We work side by side with leading cloud and database vendors to deliver the right solution for every need.",
     },
     blog: {
-      eyebrow: "News",
-      title: "Welcome to Datacosmos news",
+      eyebrow: "Blog",
+      title: "Welcome to the Datacosmos blog",
       description:
-        "Tips, news and in-depth resources produced by our cloud and database specialists.",
+        "Tips, news and rich materials produced by our cloud and database specialists.",
     },
     contato: {
       eyebrow: "Contact",

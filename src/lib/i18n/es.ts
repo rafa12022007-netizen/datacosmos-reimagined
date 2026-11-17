@@ -15,16 +15,16 @@ export const es: Dict = {
     "/sobre": "Quiénes somos",
     "/certificacoes": "Certificaciones",
     "/parceiros": "Socios",
-    "/blog": "Noticias",
+    "/blog": "Blog",
     "/contato": "Contacto",
   },
 
   common: {
     home: "Inicio",
-    talkToSpecialist: "Hable con un especialista",
+    talkToSpecialist: "Habla con un especialista",
     talkToConsultant: "Hablar con un consultor",
-    knowSolution: "Conozca la solución",
-    knowOurSolutions: "Conozca nuestras soluciones",
+    knowSolution: "Conoce la solución",
+    knowOurSolutions: "Conoce nuestras soluciones",
     seeAllSolutions: "Ver todas las soluciones",
     readArticle: "Leer artículo",
     seeAllArticles: "Ver todos los artículos",
@@ -42,7 +42,7 @@ export const es: Dict = {
   },
 
   hero: {
-    badge: "Cloud • Bases de datos • Infraestructura",
+    badge: "Cloud • Database • Infrastructure",
     titleStart: "Especialistas en Gestión de",
     titleHighlight: "Cloud",
     titleEnd: "y Bases de Datos",
@@ -76,7 +76,7 @@ export const es: Dict = {
     items: {
       team: {
         title: "Nuestra misión",
-        text: "Impulsar empresas mediante el mejor y más eficiente uso de datos, análisis y tecnologías en la nube.",
+        text: "Impulsar empresas mediante el mejor y más eficiente uso de datos, análisis y nubes.",
       },
       critical: {
         title: "Nuestro origen",
@@ -91,7 +91,7 @@ export const es: Dict = {
         text: "Administración para una infraestructura segura, eficiente y alineada con su negocio.",
       },
       projects: {
-        title: "Tecnología que genera valor real",
+        title: "Tecnología en valor real",
         text: "Proyectos de TI para impulsar la innovación y optimizar operaciones.",
       },
     },
@@ -116,11 +116,11 @@ export const es: Dict = {
       highlights: [
         {
           title: "Gestión Completa de Infraestructura",
-          text: "Confíenos la gestión continua de su infraestructura cloud. Garantizamos rendimiento, seguridad y optimización de costos 24/7 para IaaS, PaaS y DBaaS.",
+          text: "Deje la gestión continua de su infraestructura cloud con nosotros. Garantizamos rendimiento, seguridad y optimización de costos 24/7 para IaaS, PaaS y DBaaS.",
         },
         {
-          title: "Monitoreo con Panel Exclusivo",
-          text: "Acceda a información en tiempo real con nuestro panel exclusivo. Monitoree el rendimiento, la utilización de recursos y la seguridad de su infraestructura para tomar decisiones fundamentadas.",
+          title: "Monitoreo con Dashboard Exclusivo",
+          text: "Acceda a información en tiempo real con nuestro dashboard exclusivo. Monitoree el rendimiento, la utilización de recursos y la seguridad de su infraestructura para tomar decisiones fundamentadas.",
         },
         {
           title: "Soporte y Mantenimiento",
@@ -143,7 +143,7 @@ export const es: Dict = {
     "database-services": {
       category: "Bases de Datos",
       title: "Database Services",
-      description: "Administración y gestión integral de su base de datos.",
+      description: "Gestión completa en la administración de su base de datos.",
       short: "Potencie sus datos con soluciones avanzadas y personalizadas.",
       topics: ["Oracle", "SQL Server", "MySQL", "PostgreSQL", "ClickHouse", "MongoDB"],
       intro:
@@ -220,30 +220,30 @@ export const es: Dict = {
     licenciamento: {
       category: "Licenciamiento",
       title: "Licenciamiento de Software",
-      description: "Estrategias inteligentes para optimizar inversiones y garantizar el cumplimiento normativo.",
-      short: "Estrategias de licenciamiento para la eficiencia, el cumplimiento normativo y el ahorro.",
+      description: "Estrategias inteligentes para optimizar inversiones y conformidad.",
+      short: "Estrategias de licenciamiento para eficiencia, conformidad y ahorro.",
       topics: [
         "Consultoría de Licenciamiento",
         "Gestión de Portafolio de Licencias",
-        "Auditoría de Cumplimiento",
+        "Auditoría de Conformidad",
         "Entornos Virtuales",
         "Bases de Datos",
         "Software como Servicio (SaaS)",
       ],
       intro:
-        "Datacosmos es especialista en estrategias de licenciamiento de software que garantizan el cumplimiento normativo, optimizan costos y apoyan el crecimiento y la transformación digital de su negocio. Ofrecemos gestión y consultoría de licencias para una gama completa de productos de software.",
+        "Datacosmos es especialista en estrategias de licenciamiento de software que garantizan la conformidad, optimizan costos y apoyan el crecimiento y la transformación digital de su negocio. Ofrecemos gestión y consultoría de licencias para una gama completa de productos de software.",
       highlights: [
         {
           title: "Consultoría de Licenciamiento",
-          text: "Soluciones de licenciamiento Microsoft y Oracle, adecuadas a sus necesidades empresariales y requisitos de cumplimiento normativo.",
+          text: "Soluciones de licenciamiento Microsoft y Oracle, adecuadas a sus necesidades empresariales y requisitos de conformidad.",
         },
         {
           title: "Gestión de Portafolio de Licencias",
           text: "Gestión completa de su portafolio de licencias para maximizar el valor de sus inversiones en software y evitar gastos innecesarios.",
         },
         {
-          title: "Auditoría de Cumplimiento",
-          text: "Servicios de auditoría para evaluar y garantizar que sus licencias de software cumplan los términos y condiciones de los proveedores, minimizando riesgos legales.",
+          title: "Auditoría de Conformidad",
+          text: "Servicios de auditoría para evaluar y garantizar la conformidad de sus licencias de software con los términos y condiciones de los proveedores, minimizando riesgos legales.",
         },
         {
           title: "Licenciamiento para Entornos Virtuales",
@@ -262,7 +262,7 @@ export const es: Dict = {
   },
 
   servicePage: {
-    whatWeCover: "Áreas que cubrimos",
+    whatWeCover: "Qué atendemos",
     howWeWorkEyebrow: "Servicios y soluciones",
     howWeWorkTitle: "Cómo podemos ayudar a su empresa",
     othersEyebrow: "Otras soluciones",
@@ -277,14 +277,14 @@ export const es: Dict = {
   },
 
   blog: {
-    eyebrow: "Consejos, novedades y recursos especializados",
-    title: "Noticias y contenido técnico",
-    cta: "Consulte nuestras noticias",
+    eyebrow: "Consejos, novedades y materiales enriquecedores",
+    title: "Contenido técnico de nuestro blog",
+    cta: "Acceda a nuestro blog",
     readArticleOf: (title: string) => `Leer artículo: ${title}`,
     posts: {
       clickhousePipeline: {
-        title: "Cómo crear un flujo de análisis de datos eficiente con ClickHouse",
-        category: "Análisis de datos",
+        title: "Cómo montar un pipeline de analytics eficiente con ClickHouse",
+        category: "Analytics",
         date: "3 de sep. de 2025",
         readingTime: "4 min de lectura",
         excerpt:
@@ -315,12 +315,12 @@ export const es: Dict = {
           "En los últimos años, cada vez más empresas han migrado sus operaciones a la nube en busca de flexibilidad, innovación y reducción de costos...",
       },
       oracleDevops: {
-        title: "7 consejos de Oracle Cloud DevOps para automatizar despliegues",
+        title: "7 consejos de Oracle Cloud DevOps para automatizar deployments",
         category: "Cloud",
         date: "30 de jul. de 2025",
         readingTime: "5 min de lectura",
         excerpt:
-          "En el día a día de los equipos de tecnología, la automatización de despliegues marca la diferencia. Si antes lanzar una nueva versión llevaba semanas y exigía...",
+          "En la rutina de los equipos de tecnología, la automatización de deployments marca la diferencia. Si antes lanzar una nueva versión llevaba semanas y exigía...",
       },
       dataLake: {
         title: "Data Lake: guía completa para entender, usar y comparar sistemas",
@@ -339,11 +339,11 @@ export const es: Dict = {
   },
 
   footer: {
-    tagline: "Impulsamos empresas mediante el mejor y más eficiente uso de datos, análisis y tecnologías en la nube.",
+    tagline: "Impulsamos empresas mediante el mejor y más eficiente uso de datos, análisis y nubes.",
     company: "Empresa",
     solutions: "Soluciones",
     contact: "Contacto",
-    contactCta: "Hable con un especialista",
+    contactCta: "Habla con un especialista",
     privacy: "Política de privacidad",
     rights: "© DataCosmos — Todos los derechos reservados.",
     linkedinAria: "Datacosmos en LinkedIn",
@@ -376,7 +376,7 @@ export const es: Dict = {
       eyebrow: "Quiénes somos",
       title: "Conozca Datacosmos",
       description:
-        "Datacosmos tiene la misión de impulsar empresas mediante el mejor y más eficiente uso de datos, análisis y tecnologías en la nube.",
+        "Datacosmos tiene la misión de impulsar empresas mediante el mejor y más eficiente uso de datos, análisis y nubes.",
       heading: "Nuestro origen",
       paragraphOne:
         "Fundada en 2019, Datacosmos es una consultora de tecnología especializada en servicios de bases de datos e infraestructura cloud, formada por profesionales con más de 25 años de experiencia en consultoría tecnológica, con cientos de casos de éxito, proyectos en todo Brasil y reconocimiento comprobado.",
@@ -399,7 +399,7 @@ export const es: Dict = {
         clients: { value: "+ de 40", label: "Clientes atendidos" },
         hours: { value: "+ de 16 mil", label: "Horas de trabajo" },
         servers: { value: "+ de 120", label: "Servidores monitoreados" },
-        upgrades: { value: "+ de 110", label: "Actualizaciones de bases de datos" },
+        upgrades: { value: "+ de 110", label: "Upgrades de base de datos" },
       },
     },
     parceiros: {
@@ -409,24 +409,24 @@ export const es: Dict = {
         "Trabajamos lado a lado con los principales fabricantes de cloud y bases de datos para entregar la solución correcta para cada necesidad.",
     },
     blog: {
-      eyebrow: "Noticias",
-      title: "Bienvenidos a las noticias de Datacosmos",
+      eyebrow: "Blog",
+      title: "Bienvenidos al blog de Datacosmos",
       description:
-        "Consejos, novedades y recursos especializados producidos por nuestros especialistas en cloud y bases de datos.",
+        "Consejos, novedades y materiales enriquecedores producidos por nuestros especialistas en cloud y bases de datos.",
     },
     contato: {
       eyebrow: "Contacto",
       title: "Póngase en contacto",
       description:
         "Contáctenos sobre cualquier asunto relacionado con nuestra empresa o servicios. Haremos todo lo posible para responderle lo antes posible.",
-      formTitle: "Hable con un especialista",
+      formTitle: "Habla con un especialista",
       formSubtitle: "Complete los datos y uno de nuestros consultores se pondrá en contacto.",
       name: "Nombre",
       namePlaceholder: "Su nombre",
       nameRequired: "Ingrese su nombre.",
-      email: "Correo electrónico",
+      email: "E-mail",
       emailPlaceholder: "usted@empresa.com",
-      emailRequired: "Ingrese un correo electrónico válido.",
+      emailRequired: "Ingrese un e-mail válido.",
       company: "Empresa",
       companyPlaceholder: "Nombre de la empresa",
       phone: "Teléfono",
@@ -436,7 +436,7 @@ export const es: Dict = {
       submit: "Enviar",
       sent: "¡Gracias! Abrimos su correo con el mensaje listo para enviar.",
       mailSubject: "Contacto desde el sitio — Datacosmos",
-      emailCardTitle: "Enviar un correo electrónico ahora",
+      emailCardTitle: "Enviar un e-mail ahora",
       whatsappCardTitle: "Hablar por WhatsApp ahora",
       whatsappCardText: "Atención comercial",
       addressCardTitle: "Dónde estamos",

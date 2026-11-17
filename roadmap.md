@@ -5,8 +5,3 @@
 - [x] Atualizar os textos de busca e compartilhamento das páginas alteradas.
 - [x] Manter Notícias, Parceiros, Certificações, rotas e funcionalidades existentes.
 - [x] Verificar tipos, build e navegação em mobile e desktop; corrigir regressões.
-
-## Revisão de conteúdo e traduções
-- [x] Comparar os textos das soluções, empresa e contato com a referência.
-- [x] Corrigir inconsistências e expressões pouco naturais em PT/EN/ES, preservando marcas e fatos.
-- [x] Conferir os três idiomas e a persistência da escolha em todas as páginas.

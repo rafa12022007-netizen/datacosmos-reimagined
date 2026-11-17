@@ -41,7 +41,7 @@ export const pt = {
   },
 
   hero: {
-    badge: "Cloud • Banco de dados • Infraestrutura",
+    badge: "Cloud • Database • Infrastructure",
     titleStart: "Especialistas em Gestão de",
     titleHighlight: "Cloud",
     titleEnd: "e banco de dados",
