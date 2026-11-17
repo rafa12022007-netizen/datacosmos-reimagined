@@ -1,7 +1,7 @@
 import type { Extra } from "./pt";
 
 export const enExtra: Extra = {
-  menu: { services: "Services", technologies: "Technologies", about: "About Us" },
+  menu: { services: "Services", technologies: "Technologies", about: "Who We Are" },
   labels: {
     "/cloud-services": "Cloud Services",
     "/database-services": "Database Services",
@@ -97,7 +97,7 @@ export const enExtra: Extra = {
     messageRequired: "Please write your message.",
   },
   whistle: {
-    eyebrow: "About Us",
+    eyebrow: "Who We Are",
     title: "Whistleblower Channel",
     paragraphs: [
       "DATACOSMOS values integrity, responsibility and transparency with its public.",

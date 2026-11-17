@@ -7,7 +7,7 @@ type Pkg = { title: string; tech: string; goal: string; benefits: string; packag
 type Privacy = { id: string; title: string; blocks: (string | string[])[] };
 
 export const ptExtra = {
-  menu: { services: "Serviços", technologies: "Tecnologias", about: "Sobre Nós" },
+  menu: { services: "Serviços", technologies: "Tecnologias", about: "Quem Somos" },
   labels: {
     "/cloud-services": "Cloud Services",
     "/database-services": "Database Services",
@@ -103,7 +103,7 @@ export const ptExtra = {
     messageRequired: "Escreva sua mensagem.",
   },
   whistle: {
-    eyebrow: "Sobre Nós",
+    eyebrow: "Quem Somos",
     title: "Canal de Denúncias",
     paragraphs: [
       "A DATACOSMOS preza pela integridade, responsabilidade e transparência com seu público.",

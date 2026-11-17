@@ -12,7 +12,7 @@ export const en: Dict = {
     "/database-services": "Database Services",
     "/projetos-de-ti": "IT Projects",
     "/licenciamento": "Software Licensing",
-    "/sobre": "About us",
+    "/sobre": "Who We Are",
     "/certificacoes": "Certifications",
     "/parceiros": "Partners",
     "/blog": "Blog",
@@ -373,7 +373,7 @@ export const en: Dict = {
         "We drive your market leadership with customized cloud and database solutions, ensuring operational efficiency and accelerated innovation.",
     },
     sobre: {
-      eyebrow: "About us",
+      eyebrow: "Who We Are",
       title: "Get to know Datacosmos",
       description:
         "Datacosmos has the mission of driving companies through the best and most efficient use of data, analytics and clouds.",
