@@ -73,10 +73,7 @@ export function ServicePage({ id }: { id: ServiceId }) {
 
       <section className="section-y bg-surface/50">
         <div className="container-page">
-          <Reveal className="max-w-3xl">
-            <h2 className="heading-section text-foreground">{cols.subtitle}</h2>
-          </Reveal>
-          <div className="mt-[clamp(2rem,4vw,3rem)] grid gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-2">
+          <div className="grid gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-2">
             {(
               [
                 { key: "services", title: x.serviceColumns.servicesTitle, lead: cols.servicesLead, items: cols.services, round: true },
