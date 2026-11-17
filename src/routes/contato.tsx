@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { ADDRESS, CONTACT_EMAIL, CONTACT_HREF, WHATSAPP_HREF } from "@/lib/site-data";
 import { useT } from "@/lib/i18n";
+import { useExtra } from "@/lib/content";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Primitives";
 
@@ -30,11 +31,12 @@ const field =
 function ContatoPage() {
   const t = useT();
   const page = t.pages.contato;
+  const x = useExtra();
   const [sent, setSent] = useState(false);
 
   return (
     <>
-      <PageHero eyebrow={page.eyebrow} title={page.title} description={page.description} />
+      <PageHero eyebrow={page.eyebrow} title={x.form.contactTitle} description={x.form.contactDescription} />
 
       <section className="section-y">
         <div className="container-page grid items-start gap-[clamp(2rem,5vw,3.5rem)] lg:grid-cols-[1.1fr_1fr]">
@@ -53,7 +55,7 @@ function ContatoPage() {
                   String(data.get("mensagem") ?? ""),
                 ].join("\n");
                 window.location.href = `${CONTACT_HREF}?subject=${encodeURIComponent(
-                  page.mailSubject,
+                  `${page.mailSubject}: ${data.get("assunto")}`,
                 )}&body=${encodeURIComponent(body)}`;
                 setSent(true);
               }}
@@ -96,9 +98,24 @@ function ContatoPage() {
               </div>
 
               <label className="mt-4 block text-sm font-medium text-foreground">
-                {page.message}
+                {x.form.subject}
+                <input
+                  name="assunto"
+                  required
+                  className={`mt-2 ${field}`}
+                  placeholder={x.form.subjectPlaceholder}
+                  onInvalid={(e) => e.currentTarget.setCustomValidity(x.form.subjectRequired)}
+                  onInput={(e) => e.currentTarget.setCustomValidity("")}
+                />
+              </label>
+
+              <label className="mt-4 block text-sm font-medium text-foreground">
+                {x.form.messageLabel}
                 <textarea
                   name="mensagem"
+                  required
+                  onInvalid={(e) => e.currentTarget.setCustomValidity(x.form.messageRequired)}
+                  onInput={(e) => e.currentTarget.setCustomValidity("")}
                   rows={5}
                   className={`mt-2 ${field} resize-y`}
                   placeholder={page.messagePlaceholder}

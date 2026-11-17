@@ -21,7 +21,20 @@ export const WHATSAPP_HREF =
   "https://api.whatsapp.com/send?phone=5511977707877&text=Ol%C3%A1,%20Gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20Datacosmos.";
 export const LINKEDIN_HREF = "https://www.linkedin.com/company/datacosmos-consultoria";
 export const INSTAGRAM_HREF = "https://www.instagram.com/datacosmos/";
-export const PRIVACY_HREF = "https://www.datacosmos.com.br/lgpd";
+export const PRIVACY_EMAIL = "diretoria@datacosmos.com.br";
+
+/** Menus do header. Os rótulos vêm de useExtra().labels / menu. */
+export const menuGroups = [
+  { key: "services", links: ["/cloud-services", "/database-services", "/projetos-de-ti", "/licenciamento"] },
+  {
+    key: "technologies",
+    links: ["/tecnologias/aws", "/tecnologias/oci", "/tecnologias/postgresql", "/tecnologias/saveincloud"],
+  },
+  { key: "about", links: ["/sobre", "/privacidade", "/canal-de-denuncias", "/contato"] },
+] as const;
+
+/** Links diretos na barra (Parceiros e Notícias preservados). */
+export const directLinks = ["/parceiros", "/blog"] as const;
 
 /** Rotas de navegação. Os rótulos vêm do dicionário de idioma (src/lib/i18n). */
 export const navLinks = [

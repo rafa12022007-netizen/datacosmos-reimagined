@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { useT } from "@/lib/i18n";
+import { useExtra } from "@/lib/content";
 import { PageHero } from "@/components/site/PageHero";
 import { Partners } from "@/components/site/Partners";
 import { Reveal } from "@/components/site/Primitives";
@@ -27,19 +28,24 @@ export const Route = createFileRoute("/sobre")({
 function SobrePage() {
   const t = useT();
   const page = t.pages.sobre;
+  const x = useExtra();
 
   return (
     <>
-      <PageHero eyebrow={page.eyebrow} title={page.title} description={page.description} />
+      <PageHero eyebrow={page.eyebrow} title={x.labels["/sobre"]} description={x.about.mission} />
 
       <section className="section-y">
         <div className="container-page grid items-start gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-2">
-          <Reveal className="min-w-0">
-            <h2 className="heading-section text-foreground">{page.heading}</h2>
-          </Reveal>
-          <Reveal delay={0.1} className="min-w-0">
-            <p className="body-lead text-muted-foreground">{page.paragraphOne}</p>
-            <p className="body-lead mt-4 text-muted-foreground">{page.paragraphTwo}</p>
+          {[
+            { title: x.about.missionTitle, text: x.about.mission },
+            { title: x.about.originTitle, text: x.about.origin },
+          ].map((block, i) => (
+            <Reveal key={block.title} delay={i * 0.1} className="min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft sm:p-8">
+              <h2 className="heading-section text-foreground">{block.title}</h2>
+              <p className="body-lead mt-4 text-muted-foreground">{block.text}</p>
+            </Reveal>
+          ))}
+          <Reveal delay={0.2} className="min-w-0 lg:col-span-2">
             <Link
               to="/solucoes"
               className="group mt-8 inline-flex min-h-13 items-center gap-2 rounded-full btn-primary px-7 text-base font-semibold shadow-soft hover:shadow-glow"

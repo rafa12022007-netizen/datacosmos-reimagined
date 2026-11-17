@@ -1,11 +1,15 @@
 import { motion } from "motion/react";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check, Cloud, Database, Server, ShieldCheck } from "lucide-react";
+import { ArrowRight, Check, Cloud, Database, Server, ShieldCheck, Activity, LifeBuoy, Lightbulb, Layers, Settings } from "lucide-react";
+import { useExtra } from "@/lib/content";
 import { services, type ServiceId } from "@/lib/site-data";
 import { useT } from "@/lib/i18n";
 import { PageHero } from "./PageHero";
 import { CTASection } from "./CTASection";
 import { Reveal, SectionTitle } from "./Primitives";
+
+const serviceIcons = [Settings, Activity, LifeBuoy] as const;
+const solutionIcons = [Cloud, Layers, Lightbulb] as const;
 
 const icons = { cloud: Cloud, database: Database, server: Server, shield: ShieldCheck } as const;
 
@@ -13,6 +17,8 @@ export function ServicePage({ id }: { id: ServiceId }) {
   const t = useT();
   const service = services.find((s) => s.id === id)!;
   const copy = t.services[id];
+  const x = useExtra();
+  const cols = x.serviceColumns[id];
   const Icon = icons[service.icon];
   const others = services.filter((s) => s.id !== id);
 
@@ -67,22 +73,53 @@ export function ServicePage({ id }: { id: ServiceId }) {
 
       <section className="section-y bg-surface/50">
         <div className="container-page">
-          <SectionTitle eyebrow={t.servicePage.howWeWorkEyebrow} title={t.servicePage.howWeWorkTitle} />
-          <div className="mt-[clamp(2rem,4vw,3rem)] grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {copy.highlights.map((h, i) => (
-              <motion.div
-                key={h.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
-                transition={{ duration: 0.5, delay: i * 0.08, ease: "easeOut" }}
-                whileHover={{ y: -5 }}
-                whileTap={{ scale: 0.98 }}
-                className="min-w-0 rounded-3xl border border-border bg-card p-6 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary"
-              >
-                <h3 className="text-lg font-bold text-foreground">{h.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{h.text}</p>
-              </motion.div>
+          <Reveal className="max-w-3xl">
+            <h2 className="heading-section text-foreground">{cols.subtitle}</h2>
+          </Reveal>
+          <div className="mt-[clamp(2rem,4vw,3rem)] grid gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-2">
+            {(
+              [
+                { key: "services", title: x.serviceColumns.servicesTitle, lead: cols.servicesLead, items: cols.services, round: true },
+                { key: "solutions", title: x.serviceColumns.solutionsTitle, lead: cols.solutionsLead, items: cols.solutions, round: false },
+              ] as const
+            ).map((col) => (
+              <div key={col.key} className="min-w-0">
+                <Reveal>
+                  <h3 className="text-[clamp(1.6rem,3vw,2.1rem)] font-bold text-foreground">{col.title}</h3>
+                  <p className="mt-2 font-semibold text-foreground">{col.lead}</p>
+                </Reveal>
+                <ul className="mt-6 grid gap-4">
+                  {col.items.map((h, i) => {
+                    const ItemIcon = (col.round ? serviceIcons : solutionIcons)[i % 3]!;
+                    return (
+                      <motion.li
+                        key={h.title}
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
+                        transition={{ duration: 0.5, delay: i * 0.08, ease: "easeOut" }}
+                        whileHover={{ y: -5 }}
+                        whileTap={{ scale: 0.98 }}
+                        className="flex min-w-0 items-start gap-4 rounded-3xl border border-border bg-card p-5 shadow-soft transition-colors duration-300 hover:border-primary active:border-primary sm:p-6"
+                      >
+                        <span
+                          className={
+                            col.round
+                              ? "grid h-12 w-12 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground"
+                              : "grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-surface-strong text-primary"
+                          }
+                        >
+                          <ItemIcon className="h-5 w-5" aria-hidden="true" />
+                        </span>
+                        <span className="min-w-0">
+                          <span className="block text-lg font-bold text-foreground">{h.title}</span>
+                          <span className="mt-2 block text-sm leading-relaxed text-muted-foreground">{h.text}</span>
+                        </span>
+                      </motion.li>
+                    );
+                  })}
+                </ul>
+              </div>
             ))}
           </div>
         </div>

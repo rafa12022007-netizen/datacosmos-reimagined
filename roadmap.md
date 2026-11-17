@@ -1,7 +1,7 @@
-# Atualização de conteúdo — my.datacosmos.com.br
-
-- [x] Mapear o conteúdo da página inicial, soluções, empresa e contato do site de referência.
-- [x] Substituir os textos PT/EN/ES sem alterar o sistema visual nem as animações.
-- [x] Atualizar os textos de busca e compartilhamento das páginas alteradas.
-- [x] Manter Notícias, Parceiros, Certificações, rotas e funcionalidades existentes.
-- [x] Verificar tipos, build e navegação em mobile e desktop; corrigir regressões.
+# Roadmap
+- [ ] Header: dropdowns Serviços / Tecnologias / Sobre Nós + link Oportunidades de emprego (mobile agrupado)
+- [ ] Páginas de serviço: colunas "Serviços" e "Soluções" (3 blocos cada)
+- [ ] /tecnologias/aws, /tecnologias/oci, /tecnologias/postgresql, /tecnologias/saveincloud
+- [ ] /privacidade (índice A–P), /canal-de-denuncias (formulário), /vagas
+- [ ] /sobre missão e origem; /contato com Assunto*
+- [ ] PT/EN/ES completos; Parceiros e Notícias intactos
