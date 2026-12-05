@@ -6,9 +6,9 @@ import { useT } from "@/lib/i18n";
 import { PageHero } from "@/components/site/PageHero";
 import { CTASection } from "@/components/site/CTASection";
 
-const title = "Blog | Dicas e novidades sobre Cloud e Banco de Dados | Datacosmos";
+const title = "Notícias | Dicas e novidades sobre Cloud e Banco de Dados | Datacosmos";
 const description =
-  "Dicas, novidades e materiais ricos sobre cloud, banco de dados, ClickHouse, PostgreSQL, Oracle e infraestrutura corporativa.";
+  "Notícias, dicas e materiais ricos sobre cloud, banco de dados, ClickHouse, PostgreSQL, Oracle e infraestrutura corporativa.";
 
 export const Route = createFileRoute("/blog")({
   head: () => ({

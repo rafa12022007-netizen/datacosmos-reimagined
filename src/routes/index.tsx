@@ -7,9 +7,9 @@ import { Partners } from "@/components/site/Partners";
 import { Blog } from "@/components/site/Blog";
 import { CTASection } from "@/components/site/CTASection";
 
-const title = "Datacosmos | Cloud, Banco de Dados e Infraestrutura";
+const title = "Datacosmos | Especialistas em Gestão de Cloud e Banco de Dados";
 const description =
-  "Transformamos sua infraestrutura tecnológica com soluções avançadas de banco de dados e infraestrutura cloud. Especialistas em Cloud e Database Services.";
+  "Impulsionamos sua liderança no mercado com soluções de cloud e banco de dados customizadas, garantindo eficiência operacional e inovação acelerada.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

@@ -11,15 +11,22 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlogRouteImport } from './routes/blog'
+import { Route as CanalDeDenunciasRouteImport } from './routes/canal-de-denuncias'
 import { Route as CertificacoesRouteImport } from './routes/certificacoes'
 import { Route as CloudServicesRouteImport } from './routes/cloud-services'
 import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as DatabaseServicesRouteImport } from './routes/database-services'
 import { Route as LicenciamentoRouteImport } from './routes/licenciamento'
 import { Route as ParceirosRouteImport } from './routes/parceiros'
+import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as ProjetosDeTiRouteImport } from './routes/projetos-de-ti'
 import { Route as SobreRouteImport } from './routes/sobre'
 import { Route as SolucoesRouteImport } from './routes/solucoes'
+import { Route as VagasRouteImport } from './routes/vagas'
+import { Route as TecnologiasAwsRouteImport } from './routes/tecnologias.aws'
+import { Route as TecnologiasOciRouteImport } from './routes/tecnologias.oci'
+import { Route as TecnologiasPostgresqlRouteImport } from './routes/tecnologias.postgresql'
+import { Route as TecnologiasSaveincloudRouteImport } from './routes/tecnologias.saveincloud'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -29,6 +36,11 @@ const IndexRoute = IndexRouteImport.update({
 const BlogRoute = BlogRouteImport.update({
   id: '/blog',
   path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CanalDeDenunciasRoute = CanalDeDenunciasRouteImport.update({
+  id: '/canal-de-denuncias',
+  path: '/canal-de-denuncias',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CertificacoesRoute = CertificacoesRouteImport.update({
@@ -61,6 +73,11 @@ const ParceirosRoute = ParceirosRouteImport.update({
   path: '/parceiros',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacidadeRoute = PrivacidadeRouteImport.update({
+  id: '/privacidade',
+  path: '/privacidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProjetosDeTiRoute = ProjetosDeTiRouteImport.update({
   id: '/projetos-de-ti',
   path: '/projetos-de-ti',
@@ -76,101 +93,175 @@ const SolucoesRoute = SolucoesRouteImport.update({
   path: '/solucoes',
   getParentRoute: () => rootRouteImport,
 } as any)
+const VagasRoute = VagasRouteImport.update({
+  id: '/vagas',
+  path: '/vagas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TecnologiasAwsRoute = TecnologiasAwsRouteImport.update({
+  id: '/tecnologias/aws',
+  path: '/tecnologias/aws',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TecnologiasOciRoute = TecnologiasOciRouteImport.update({
+  id: '/tecnologias/oci',
+  path: '/tecnologias/oci',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TecnologiasPostgresqlRoute = TecnologiasPostgresqlRouteImport.update({
+  id: '/tecnologias/postgresql',
+  path: '/tecnologias/postgresql',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TecnologiasSaveincloudRoute = TecnologiasSaveincloudRouteImport.update({
+  id: '/tecnologias/saveincloud',
+  path: '/tecnologias/saveincloud',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/blog': typeof BlogRoute
+  '/canal-de-denuncias': typeof CanalDeDenunciasRoute
   '/certificacoes': typeof CertificacoesRoute
   '/cloud-services': typeof CloudServicesRoute
   '/contato': typeof ContatoRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
   '/parceiros': typeof ParceirosRoute
+  '/privacidade': typeof PrivacidadeRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
   '/sobre': typeof SobreRoute
   '/solucoes': typeof SolucoesRoute
+  '/vagas': typeof VagasRoute
+  '/tecnologias/aws': typeof TecnologiasAwsRoute
+  '/tecnologias/oci': typeof TecnologiasOciRoute
+  '/tecnologias/postgresql': typeof TecnologiasPostgresqlRoute
+  '/tecnologias/saveincloud': typeof TecnologiasSaveincloudRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/blog': typeof BlogRoute
+  '/canal-de-denuncias': typeof CanalDeDenunciasRoute
   '/certificacoes': typeof CertificacoesRoute
   '/cloud-services': typeof CloudServicesRoute
   '/contato': typeof ContatoRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
   '/parceiros': typeof ParceirosRoute
+  '/privacidade': typeof PrivacidadeRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
   '/sobre': typeof SobreRoute
   '/solucoes': typeof SolucoesRoute
+  '/vagas': typeof VagasRoute
+  '/tecnologias/aws': typeof TecnologiasAwsRoute
+  '/tecnologias/oci': typeof TecnologiasOciRoute
+  '/tecnologias/postgresql': typeof TecnologiasPostgresqlRoute
+  '/tecnologias/saveincloud': typeof TecnologiasSaveincloudRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/blog': typeof BlogRoute
+  '/canal-de-denuncias': typeof CanalDeDenunciasRoute
   '/certificacoes': typeof CertificacoesRoute
   '/cloud-services': typeof CloudServicesRoute
   '/contato': typeof ContatoRoute
   '/database-services': typeof DatabaseServicesRoute
   '/licenciamento': typeof LicenciamentoRoute
   '/parceiros': typeof ParceirosRoute
+  '/privacidade': typeof PrivacidadeRoute
   '/projetos-de-ti': typeof ProjetosDeTiRoute
   '/sobre': typeof SobreRoute
   '/solucoes': typeof SolucoesRoute
+  '/vagas': typeof VagasRoute
+  '/tecnologias/aws': typeof TecnologiasAwsRoute
+  '/tecnologias/oci': typeof TecnologiasOciRoute
+  '/tecnologias/postgresql': typeof TecnologiasPostgresqlRoute
+  '/tecnologias/saveincloud': typeof TecnologiasSaveincloudRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/blog'
+    | '/canal-de-denuncias'
     | '/certificacoes'
     | '/cloud-services'
     | '/contato'
     | '/database-services'
     | '/licenciamento'
     | '/parceiros'
+    | '/privacidade'
     | '/projetos-de-ti'
     | '/sobre'
     | '/solucoes'
+    | '/vagas'
+    | '/tecnologias/aws'
+    | '/tecnologias/oci'
+    | '/tecnologias/postgresql'
+    | '/tecnologias/saveincloud'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/blog'
+    | '/canal-de-denuncias'
     | '/certificacoes'
     | '/cloud-services'
     | '/contato'
     | '/database-services'
     | '/licenciamento'
     | '/parceiros'
+    | '/privacidade'
     | '/projetos-de-ti'
     | '/sobre'
     | '/solucoes'
+    | '/vagas'
+    | '/tecnologias/aws'
+    | '/tecnologias/oci'
+    | '/tecnologias/postgresql'
+    | '/tecnologias/saveincloud'
   id:
     | '__root__'
     | '/'
     | '/blog'
+    | '/canal-de-denuncias'
     | '/certificacoes'
     | '/cloud-services'
     | '/contato'
     | '/database-services'
     | '/licenciamento'
     | '/parceiros'
+    | '/privacidade'
     | '/projetos-de-ti'
     | '/sobre'
     | '/solucoes'
+    | '/vagas'
+    | '/tecnologias/aws'
+    | '/tecnologias/oci'
+    | '/tecnologias/postgresql'
+    | '/tecnologias/saveincloud'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BlogRoute: typeof BlogRoute
+  CanalDeDenunciasRoute: typeof CanalDeDenunciasRoute
   CertificacoesRoute: typeof CertificacoesRoute
   CloudServicesRoute: typeof CloudServicesRoute
   ContatoRoute: typeof ContatoRoute
   DatabaseServicesRoute: typeof DatabaseServicesRoute
   LicenciamentoRoute: typeof LicenciamentoRoute
   ParceirosRoute: typeof ParceirosRoute
+  PrivacidadeRoute: typeof PrivacidadeRoute
   ProjetosDeTiRoute: typeof ProjetosDeTiRoute
   SobreRoute: typeof SobreRoute
   SolucoesRoute: typeof SolucoesRoute
+  VagasRoute: typeof VagasRoute
+  TecnologiasAwsRoute: typeof TecnologiasAwsRoute
+  TecnologiasOciRoute: typeof TecnologiasOciRoute
+  TecnologiasPostgresqlRoute: typeof TecnologiasPostgresqlRoute
+  TecnologiasSaveincloudRoute: typeof TecnologiasSaveincloudRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -187,6 +278,13 @@ declare module '@tanstack/react-router' {
       path: '/blog'
       fullPath: '/blog'
       preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/canal-de-denuncias': {
+      id: '/canal-de-denuncias'
+      path: '/canal-de-denuncias'
+      fullPath: '/canal-de-denuncias'
+      preLoaderRoute: typeof CanalDeDenunciasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/certificacoes': {
@@ -231,6 +329,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ParceirosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacidade': {
+      id: '/privacidade'
+      path: '/privacidade'
+      fullPath: '/privacidade'
+      preLoaderRoute: typeof PrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/projetos-de-ti': {
       id: '/projetos-de-ti'
       path: '/projetos-de-ti'
@@ -252,21 +357,63 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SolucoesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/vagas': {
+      id: '/vagas'
+      path: '/vagas'
+      fullPath: '/vagas'
+      preLoaderRoute: typeof VagasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tecnologias/aws': {
+      id: '/tecnologias/aws'
+      path: '/tecnologias/aws'
+      fullPath: '/tecnologias/aws'
+      preLoaderRoute: typeof TecnologiasAwsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tecnologias/oci': {
+      id: '/tecnologias/oci'
+      path: '/tecnologias/oci'
+      fullPath: '/tecnologias/oci'
+      preLoaderRoute: typeof TecnologiasOciRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tecnologias/postgresql': {
+      id: '/tecnologias/postgresql'
+      path: '/tecnologias/postgresql'
+      fullPath: '/tecnologias/postgresql'
+      preLoaderRoute: typeof TecnologiasPostgresqlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tecnologias/saveincloud': {
+      id: '/tecnologias/saveincloud'
+      path: '/tecnologias/saveincloud'
+      fullPath: '/tecnologias/saveincloud'
+      preLoaderRoute: typeof TecnologiasSaveincloudRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BlogRoute: BlogRoute,
+  CanalDeDenunciasRoute: CanalDeDenunciasRoute,
   CertificacoesRoute: CertificacoesRoute,
   CloudServicesRoute: CloudServicesRoute,
   ContatoRoute: ContatoRoute,
   DatabaseServicesRoute: DatabaseServicesRoute,
   LicenciamentoRoute: LicenciamentoRoute,
   ParceirosRoute: ParceirosRoute,
+  PrivacidadeRoute: PrivacidadeRoute,
   ProjetosDeTiRoute: ProjetosDeTiRoute,
   SobreRoute: SobreRoute,
   SolucoesRoute: SolucoesRoute,
+  VagasRoute: VagasRoute,
+  TecnologiasAwsRoute: TecnologiasAwsRoute,
+  TecnologiasOciRoute: TecnologiasOciRoute,
+  TecnologiasPostgresqlRoute: TecnologiasPostgresqlRoute,
+  TecnologiasSaveincloudRoute: TecnologiasSaveincloudRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

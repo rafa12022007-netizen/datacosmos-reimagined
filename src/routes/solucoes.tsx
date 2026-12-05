@@ -9,9 +9,9 @@ import { CTASection } from "@/components/site/CTASection";
 
 const icons = { cloud: Cloud, database: Database, server: Server, shield: ShieldCheck } as const;
 
-const title = "Soluções | Cloud, Banco de Dados e Infraestrutura | Datacosmos";
+const title = "Soluções em Cloud e Banco de Dados | Datacosmos";
 const description =
-  "Conheça as soluções da Datacosmos: Cloud Services, Database Services, Projetos de TI e licenciamento de software Oracle e Microsoft.";
+  "Conheça as soluções Datacosmos: Cloud Services, Database Services, Projetos de TI e Licenciamento de Software.";
 
 export const Route = createFileRoute("/solucoes")({
   head: () => ({

@@ -198,7 +198,7 @@
 
 /* Carrossel infinito dos parceiros (apenas transform — sem recálculo de layout). */
 @utility marquee-track {
-  animation: marquee-x 13s linear infinite;
+  animation: marquee-x 30s linear infinite;
   will-change: transform;
 }
 

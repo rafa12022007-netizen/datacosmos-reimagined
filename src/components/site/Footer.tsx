@@ -7,20 +7,23 @@ import {
   CONTACT_HREF,
   INSTAGRAM_HREF,
   LINKEDIN_HREF,
-  PRIVACY_HREF,
 } from "@/lib/site-data";
 import { useT } from "@/lib/i18n";
+import { useExtra } from "@/lib/content";
 
 const columns = [
-  { titleKey: "company", links: ["/sobre", "/certificacoes", "/parceiros", "/blog"] },
+  { titleKey: "company", links: ["/sobre", "/certificacoes", "/parceiros", "/blog", "/vagas", "/canal-de-denuncias"] },
   {
     titleKey: "solutions",
-    links: ["/cloud-services", "/database-services", "/projetos-de-ti", "/licenciamento"],
+    links: ["/cloud-services", "/database-services", "/projetos-de-ti", "/licenciamento", "/tecnologias/aws", "/tecnologias/oci", "/tecnologias/postgresql", "/tecnologias/saveincloud"],
   },
 ] as const;
 
 export function Footer() {
   const t = useT();
+  const x = useExtra();
+  const label = (to: string) =>
+    (x.labels as Record<string, string>)[to] ?? (t.nav as Record<string, string>)[to] ?? to;
 
   return (
     <footer className="bg-ink text-ink-foreground">
@@ -68,7 +71,7 @@ export function Footer() {
               {col.links.map((to) => (
                 <li key={to}>
                   <Link to={to} className="text-sm text-ink-muted transition-colors hover:text-primary-glow">
-                    {t.nav[to]}
+                    {label(to)}
                   </Link>
                 </li>
               ))}
@@ -106,14 +109,9 @@ export function Footer() {
       <div className="border-t border-ink-muted/20">
         <div className="container-page flex flex-col gap-3 py-6 text-xs text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <p>{t.footer.rights}</p>
-          <a
-            href={PRIVACY_HREF}
-            target="_blank"
-            rel="noreferrer"
-            className="transition-colors hover:text-primary-glow"
-          >
+          <Link to="/privacidade" className="transition-colors hover:text-primary-glow">
             {t.footer.privacy}
-          </a>
+          </Link>
         </div>
       </div>
     </footer>

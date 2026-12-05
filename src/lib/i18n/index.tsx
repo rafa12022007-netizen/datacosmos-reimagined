@@ -1,12 +1,13 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { pt } from "./pt";
 import { en } from "./en";
+import { es } from "./es";  
 import type { Dict } from "./types";
 
-export type Lang = "pt" | "en";
+export type Lang = "pt" | "en" | "es"; 
 export type { Dict };
 
-const dicts: Record<Lang, Dict> = { pt, en };
+const dicts: Record<Lang, Dict> = { pt, en, es };
 const STORAGE_KEY = "datacosmos:lang";
 
 type I18nValue = { lang: Lang; setLang: (lang: Lang) => void; t: Dict };
@@ -20,7 +21,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === "en" || saved === "pt") setLangState(saved);
+      if (saved === "en" || saved === "pt" || saved === "es") setLangState(saved);
     } catch {
       /* localStorage indisponível */
     }

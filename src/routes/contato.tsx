@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { motion } from "motion/react";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { ADDRESS, CONTACT_EMAIL, CONTACT_HREF, WHATSAPP_HREF, segmentKeys } from "@/lib/site-data";
+import { ADDRESS, CONTACT_EMAIL, CONTACT_HREF, WHATSAPP_HREF } from "@/lib/site-data";
 import { useT } from "@/lib/i18n";
+import { useExtra } from "@/lib/content";
 import { PageHero } from "@/components/site/PageHero";
-import { Reveal, SectionTitle } from "@/components/site/Primitives";
+import { Reveal } from "@/components/site/Primitives";
 
 const title = "Contato | Datacosmos";
 const description =
-  "Entre em contato com a Datacosmos para saber como podemos ajudar sua empresa a otimizar o uso da cloud e do banco de dados.";
+  "Fale com a Datacosmos sobre nossa empresa, serviços de cloud, banco de dados, projetos de TI e licenciamento de software.";
 
 export const Route = createFileRoute("/contato")({
   head: () => ({
@@ -31,11 +31,12 @@ const field =
 function ContatoPage() {
   const t = useT();
   const page = t.pages.contato;
+  const x = useExtra();
   const [sent, setSent] = useState(false);
 
   return (
     <>
-      <PageHero eyebrow={page.eyebrow} title={page.title} description={page.description} />
+      <PageHero eyebrow={page.eyebrow} title={x.form.contactTitle} description={x.form.contactDescription} />
 
       <section className="section-y">
         <div className="container-page grid items-start gap-[clamp(2rem,5vw,3.5rem)] lg:grid-cols-[1.1fr_1fr]">
@@ -54,7 +55,7 @@ function ContatoPage() {
                   String(data.get("mensagem") ?? ""),
                 ].join("\n");
                 window.location.href = `${CONTACT_HREF}?subject=${encodeURIComponent(
-                  page.mailSubject,
+                  `${page.mailSubject}: ${data.get("assunto")}`,
                 )}&body=${encodeURIComponent(body)}`;
                 setSent(true);
               }}
@@ -97,9 +98,24 @@ function ContatoPage() {
               </div>
 
               <label className="mt-4 block text-sm font-medium text-foreground">
-                {page.message}
+                {x.form.subject}
+                <input
+                  name="assunto"
+                  required
+                  className={`mt-2 ${field}`}
+                  placeholder={x.form.subjectPlaceholder}
+                  onInvalid={(e) => e.currentTarget.setCustomValidity(x.form.subjectRequired)}
+                  onInput={(e) => e.currentTarget.setCustomValidity("")}
+                />
+              </label>
+
+              <label className="mt-4 block text-sm font-medium text-foreground">
+                {x.form.messageLabel}
                 <textarea
                   name="mensagem"
+                  required
+                  onInvalid={(e) => e.currentTarget.setCustomValidity(x.form.messageRequired)}
+                  onInput={(e) => e.currentTarget.setCustomValidity("")}
                   rows={5}
                   className={`mt-2 ${field} resize-y`}
                   placeholder={page.messagePlaceholder}
@@ -173,25 +189,6 @@ function ContatoPage() {
         </div>
       </section>
 
-      <section className="section-y bg-surface/50">
-        <div className="container-page">
-          <SectionTitle eyebrow={t.segments.label} title={t.segments.title} align="center" />
-          <div className="mt-[clamp(2rem,4vw,3rem)] grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-            {segmentKeys.map((key, i) => (
-              <motion.div
-                key={key}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.1, margin: "0px 0px -10% 0px" }}
-                transition={{ duration: 0.45, delay: i * 0.05 }}
-                className="rounded-2xl border border-border bg-card px-4 py-5 text-center text-sm font-semibold uppercase tracking-wide text-foreground shadow-soft"
-              >
-                {t.segments.items[key]}
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
     </>
   );
 }
